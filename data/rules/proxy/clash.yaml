@@ -1,5 +1,5 @@
 # 所有需要被代理分流的域名。
-# 适用：Clash  规则数：23,817
+# 适用：Clash  规则数：23,850
 #
 payload:
   - +.000webhost.com
@@ -3837,6 +3837,7 @@ payload:
   - +.bravoteens.com
   - +.bravotube.net
   - +.bravotube.tv
+  - +.bravotv.com
   - +.brawlstars.com
   - +.brawlstarsgame.com
   - +.brazilpartneruniversity.com
@@ -4998,6 +4999,7 @@ payload:
   - +.cn.com
   - +.cnabc.com
   - +.cnbc.com
+  - +.cnbccouncils.com
   - +.cnbcfm.com
   - +.cnbeta.com
   - +.cnbetacdn.com
@@ -5020,7 +5022,6 @@ payload:
   - +.cnpmjs.org
   - +.cnpolitics.org
   - +.cnproxy.com
-  - +.cnshopin.com
   - +.cnyes.com
   - +.cnzjp.xyz
   - +.co.tv
@@ -5456,6 +5457,7 @@ payload:
   - +.cybermondaybeats4sale.com
   - +.cyberpunk.net
   - +.cyberx.com
+  - +.cygames.com
   - +.cygwin.com
   - +.cylink.pro
   - +.cylink0122.icu
@@ -6842,6 +6844,7 @@ payload:
   - +.elephanttube.com
   - +.elephanttubenew.com
   - +.elevenlabs.com
+  - +.elevenlabsusercontent.com
   - +.elgaronline.com
   - +.elifesciences.org
   - +.elite.com
@@ -8051,6 +8054,7 @@ payload:
   - +.fo
   - +.foampositeshoes.com
   - +.fochk.org
+  - +.focusfeatures.com
   - +.focusvpn.com
   - +.fofg-europe.net
   - +.fofg.org
@@ -9453,6 +9457,7 @@ payload:
   - +.greatroc.org
   - +.greatzhonghua.org
   - +.green-box-tv.com
+  - +.greenbean.media
   - +.greenbuildingstudio.com
   - +.greenfieldbookstore.com.hk
   - +.greenlakeaas.com
@@ -9670,6 +9675,7 @@ payload:
   - +.hayday.com
   - +.haydaygame.com
   - +.haygo.com
+  - +.hayu.com
   - +.hb4bbbbb.pmhcjk.com
   - +.hbabit.com
   - +.hbfile.net
@@ -10084,8 +10090,10 @@ payload:
   - +.hkci.org.hk
   - +.hkcircleapp.com
   - +.hkcitizenmedia.com
+  - +.hkcitycreation.com
   - +.hkcnews.com
   - +.hkcoc.com
+  - +.hkcourtnews.com
   - +.hkcsl.com
   - +.hkctu.org.hk
   - +.hkdailynews.com.hk
@@ -10099,6 +10107,7 @@ payload:
   - +.hkf202311.site
   - +.hkf202312.shop
   - +.hkfaa.com
+  - +.hkfeature.com
   - +.hkfreezone.com
   - +.hkfront.org
   - +.hkgalden.com
@@ -10935,6 +10944,7 @@ payload:
   - +.ilhamtohtiinstitute.org
   - +.ilife.wang
   - +.illianacomputerrecycling.com
+  - +.illumination.com
   - +.illusion111.com
   - +.illusionas.com
   - +.illusionchn.com
@@ -12636,6 +12646,7 @@ payload:
   - +.lifeatspotify.com
   - +.lifemiles.com
   - +.lifeselector.com
+  - +.lifesitenews.com
   - +.lifewire.com
   - +.lightboxcdn.com
   - +.lightbridge.com
@@ -13272,6 +13283,7 @@ payload:
   - +.massagerepublic.com
   - +.masseffect.com
   - +.masseffectarchives.com
+  - +.master-insight.com
   - +.mastercad.com
   - +.mastercard-email.com
   - +.mastercard.com
@@ -14693,8 +14705,11 @@ payload:
   - +.nbcolympics.com
   - +.nbcsports.com
   - +.nbcudigitaladops.com
+  - +.nbcumv.com
   - +.nbcuni.com
+  - +.nbcunicareers.com
   - +.nbcuniversal.com
+  - +.nbcuniversalprivacy.com
   - +.nbdh15.buzz
   - +.nbtvpn.com
   - +.nbys.tv
@@ -17184,6 +17199,7 @@ payload:
   - +.pullfolio.co
   - +.pullfolio.com
   - +.pullstring.net
+  - +.pulsehknews.com
   - +.punishbang.com
   - +.punishworld.com
   - +.punyu.com
@@ -17699,6 +17715,7 @@ payload:
   - +.renyurenquan.org
   - +.renzhe.cloud
   - +.repe21.com
+  - +.replit.com
   - +.repotama.com
   - +.repsneakermall.com
   - +.repswing.com
@@ -18627,6 +18644,7 @@ payload:
   - +.shambhalasun.com
   - +.shameless.com
   - +.shangfang.org
+  - +.shanghainationalparty.com
   - +.shangrila
   - +.shapelcounset.xyz
   - +.shapeservices.com
@@ -19175,6 +19193,7 @@ payload:
   - +.souka.xyz
   - +.soul-plus.net
   - +.soulcaliburhentai.net
+  - +.soulogic.com
   - +.soumo.info
   - +.soundcloud.cloud
   - +.soundcloud.com
@@ -20007,6 +20026,7 @@ payload:
   - +.telegram.space
   - +.telegramdownload.com
   - +.telekom.com
+  - +.telemundo.com
   - +.telerik.com
   - +.telesell.com
   - +.telex.cc
@@ -20135,6 +20155,7 @@ payload:
   - +.theclub.com.hk
   - +.theclubprive.com
   - +.theclyster.com
+  - +.thecollectivehk.com
   - +.thecompaqstore.com
   - +.theconversation.com
   - +.thecuckold.com
@@ -20198,6 +20219,7 @@ payload:
   - +.thenewslens.com
   - +.thenextweb.com
   - +.thenipslip.com
+  - +.theonlinecitizen.com
   - +.theopportunityproject.org
   - +.thepaypalshop.com
   - +.thepervs.com
@@ -20235,6 +20257,7 @@ payload:
   - +.thesponty.com
   - +.thestandard.com.hk
   - +.thestandnews.com
+  - +.thestar.com
   - +.thestationbymaker.com
   - +.thetatoken.org
   - +.theteenhome.com
@@ -20260,6 +20283,7 @@ payload:
   - +.thewgo.org
   - +.thewirechina.com
   - +.thewitcher.com
+  - +.thewitnesshk.com
   - +.thewonderful101.com
   - +.theync.com
   - +.theyxxx.com
@@ -20601,6 +20625,7 @@ payload:
   - +.torrentprivacy.com
   - +.torrenty.org
   - +.torrindex.net
+  - +.tortoisegit.org
   - +.tortoisesvn.net
   - +.torvpn.com
   - +.toshiba
@@ -21140,6 +21165,7 @@ payload:
   - +.udnfunlife.com
   - +.udomain.hk
   - +.udtrucksmeena.com
+  - +.udxfpp.com
   - +.uflash.tv
   - +.ufreevpn.com
   - +.ug
@@ -21214,9 +21240,14 @@ payload:
   - +.unityedu.cn
   - +.unityedu.com
   - +.unityedu.com.cn
+  - +.universalbeijingresort.com
+  - +.universalhorrorunleashed.com
+  - +.universalkidsresort.com
   - +.universalorlando.com
   - +.universalpictures.com
+  - +.universalpicturesathome.com
   - +.universalpicturesinternational.com
+  - +.universalproductsexperiences.com
   - +.universalscalablefirmware.org
   - +.universalstudioshollywood.com
   - +.universitypressscholarship.com
@@ -21251,6 +21282,7 @@ payload:
   - +.upfrontcfd.com
   - +.upfrontfea.com
   - +.upghsbc.com
+  - +.uphe.com
   - +.upholdjustice.org
   - +.upjav.cc
   - +.uplay-istrip.com
@@ -22426,6 +22458,7 @@ payload:
   - +.wolframalpha.com
   - +.wolterskluwer
   - +.wolterskluwer.com
+  - +.womany.net
   - +.womensnikeshox.com
   - +.womenwill.com
   - +.wonporn.com
