@@ -1,5 +1,5 @@
 # 所有需要被代理分流的域名。
-# 适用：Clash  规则数：23,850
+# 适用：Clash  规则数：23,861
 #
 payload:
   - +.000webhost.com
@@ -1030,6 +1030,7 @@ payload:
   - +.aiaa.org
   - +.aibaobei.me
   - +.aicoin.com
+  - +.aicu.cc
   - +.aig
   - +.aihub.top
   - +.aimei133.com
@@ -4142,6 +4143,7 @@ payload:
   - +.cachefly.com
   - +.cachefly.net
   - +.cachinese.com
+  - +.cachix.org
   - +.cacnw.com
   - +.cactusvpn.com
   - +.cad-mep.com
@@ -5244,6 +5246,7 @@ payload:
   - +.coursera.community
   - +.coursera.help
   - +.coursera.org
+  - +.courses.myecnu.org
   - +.coverartarchive.org
   - +.covid19-rx.org
   - +.covid19rx.org
@@ -5552,6 +5555,7 @@ payload:
   - +.danlancare.com
   - +.danlanlove.cn
   - +.danlanlove.com
+  - +.danmakus.com
   - +.danmarkbeatsbydrdre.com
   - +.danmarner.com
   - +.danskpornofilm.com
@@ -7682,9 +7686,11 @@ payload:
   - +.fastindianporn.com
   - +.fastlane.tools
   - +.fastly-edge.com
+  - +.fastly-insights.com
   - +.fastly-terrarium.com
   - +.fastly.com
   - +.fastly.net
+  - +.fastlydns.net
   - +.fastlylabs.com
   - +.fastlylb.net
   - +.fastmail.com
@@ -13451,6 +13457,7 @@ payload:
   - +.megacamz.com
   - +.megaeth.com
   - +.megafilmporno.com
+  - +.megafon.cloud
   - +.megafon.com
   - +.megahdporno.net
   - +.megapornfreehd.com
@@ -15438,6 +15445,7 @@ payload:
   - +.o365weve-dev.com
   - +.o365weve-ppe.com
   - +.o365weve.com
+  - +.o7.com
   - +.oaistatic.com
   - +.oaistatsig.com
   - +.oaiusercontent.com
@@ -19059,6 +19067,7 @@ payload:
   - +.snippetsapp.com
   - +.snjulebu.com
   - +.snk-corp.info
+  - +.snkesports.com
   - +.snkplaymore.info
   - +.snow.me
   - +.snowcorp.com
@@ -19221,6 +19230,7 @@ payload:
   - +.soylentnews.org
   - +.sp.cool
   - +.spacebattles.com
+  - +.spacedesk.net
   - +.spaceexplored.com
   - +.spacemail.com
   - +.spaceship.com
@@ -21729,6 +21739,7 @@ payload:
   - +.vivatube.com
   - +.vivaxnxx.com
   - +.vivo
+  - +.vivox.com
   - +.vivthomas.com
   - +.vixen.com
   - +.vixengroup.com

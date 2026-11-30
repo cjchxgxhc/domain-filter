@@ -4,8 +4,8 @@
 ! Homepage: https://github.com/cjchxgxhc/domain-filter
 ! Expires: 7 days (update frequency)
 ! Element hiding rules: 56 (generic: 56, domain-specific: 0)
-! URL / network rules: 504
-! Pure domain-block rules excluded: 97,425
+! URL / network rules: 498
+! Pure domain-block rules excluded: 94,692
 !
 !----------------------------------------------------------------------------!
 ! Element hiding rules (generic rules first)
@@ -210,17 +210,13 @@
 /^(\S+\.)?hg[0-9]{4,5}\.com?$/
 /^(\S+\.)?5551[0-9]{3}\.com?$/
 ||*serror*.wo.com.cn^$dnstype=A|CNAME
-||ac*.786ip.com^
 ||adi*.cnool.net^
 ||ads*-normal-hl.zijieapi.com^
 ||at*.doubanio.com^
 ||bj*.9669.cn^
 ||d*.ruiwen.com^
-||d*.xinshipu.com^
-||dm*.yxlady.com^
 ||dm-*.toutiao.com^
 ||gg*.miguvideo.com^
-||hhba0*kdh.com^
 ||impservice*.youdao.com^
 ||ja*.gamersky.com^
 ||minero-proxy-*.sh^
@@ -229,8 +225,6 @@
 ||qpb*.sohu.com^
 ||same*.stockstar.com^
 ||tracker*.qcloud.com^
-||xdyn0*jy.com^
-||xscp0*xq.com^
 ||vs*.gzcu.u3.ucweb.com^
 ||*mistat*.xiaomi.com^
 ||assoc-amazon.*^
