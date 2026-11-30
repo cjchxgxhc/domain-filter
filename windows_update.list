@@ -1,0 +1,209 @@
+! ============================================================
+! 屏蔽清单：Dell 全部服务 / Windows 更新 / Edge 更新 / 高流量后台内容
+! 格式：Adblock（AdGuard、uBlock Origin、Adblock Plus、AdGuard Home）
+! 规则：每行一条 ||域名^，自动覆盖该域及全部子域；! 开头为注释
+! 生效：系统级流量需 AdGuard for Windows / AdGuard Home / Pi-hole / 网关 DNS
+! 用法：整组删掉即可恢复对应功能，规则行保持纯域名未作改动
+! ============================================================
+
+! ===== 一、戴尔全部服务（官网/支持站/SupportAssist/驱动下载/遥测修复） =====
+! 注：||dell.com^ 会连戴尔官网一起拦，只要拦后台服务可删掉前 3 行
+||dell.com^
+||www.dell.com^
+||support.dell.com^
+||downloads.dell.com^
+||dl.dell.com^
+||dellupdater.dell.com^
+||ftp.dell.com^
+||apidp.dell.com^
+||api.dell.com^
+||is.us.dell.com^
+||hb.apis.dell.com^
+||api.agent.dcca.dell.com^
+||api.astra.dell.com^
+||remediation.dell.com^
+||content.dellsupportcenter.com^
+||dellsupportcenter.com^
+||schashcheck.sutherlandglobal.com^
+||smartcheck.sutherlandglobal.com^
+||cloud.blancco.com^
+
+! ===== 二、Windows Update / 传递优化 / 定义更新 =====
+! 含元数据、下载节点、DO 缓存、NSATC 别名；拦后系统补丁与病毒定义停更
+! 若个别 HTTPS 站点证书异常，加 @@||ctldl.windowsupdate.com^ 放行证书链
+||windowsupdate.microsoft.com^
+||update.microsoft.com^
+||windowsupdate.com^
+||download.windowsupdate.com^
+||au.download.windowsupdate.com^
+||download.microsoft.com^
+||ntservicepack.microsoft.com^
+||wustat.windows.com^
+||stats.microsoft.com^
+||definitionupdates.microsoft.com^
+||delivery.mp.microsoft.com^
+||dl.delivery.mp.microsoft.com^
+||do.dsp.mp.microsoft.com^
+||prod.do.dsp.mp.microsoft.com^
+||emdl.ws.microsoft.com^
+||tsfe.trafficshaping.dsp.mp.microsoft.com^
+||adl.windows.com^
+||sls.update.microsoft.com^
+||fe2.update.microsoft.com^
+||fe2cr.update.microsoft.com^
+||fe3.delivery.mp.microsoft.com^
+||fe3cr.delivery.mp.microsoft.com^
+||fe3.delivery.dsp.mp.microsoft.com^
+||sls.update.microsoft.com.nsatc.net^
+||fe2.update.microsoft.com.nsatc.net^
+||fe3.delivery.dsp.mp.microsoft.com.nsatc.net^
+||audownload.windowsupdate.nsatc.net^
+! -- CDP / 授权 / Intune 管理端点 --
+||api.cdp.microsoft.com^
+||licensing.mp.microsoft.com^
+||manage.microsoft.com^
+
+! ===== 三、Edge 更新（检查服务 + 安装包 CDN） =====
+||msedge.api.cdp.microsoft.com^
+||edge.microsoft.com^
+||edge.activity.windows.com^
+||config.edge.skype.com^
+||msedge.b.tlu.dl.delivery.mp.microsoft.com^
+||msedge.b.dl.delivery.mp.microsoft.com^
+||msedge.f.tlu.dl.delivery.mp.microsoft.com^
+||msedge.f.dl.delivery.mp.microsoft.com^
+||msedge.sf.tlu.dl.delivery.mp.microsoft.com^
+||msedge.sf.dl.delivery.mp.microsoft.com^
+||msedge.sb.tlu.dl.delivery.mp.microsoft.com^
+||msedge.sb.dl.delivery.mp.microsoft.com^
+||evoke-windowsservices-tas.msedge.net^
+
+! ===== 四、遥测 / 诊断 / 错误报告（高频回传） =====
+||events.data.microsoft.com^
+||v10.events.data.microsoft.com^
+||v10c.events.data.microsoft.com^
+||v10.vortex-win.data.microsoft.com^
+||vortex.data.microsoft.com^
+||vortex-win.data.microsoft.com^
+||settings-win.data.microsoft.com^
+||settings.data.microsoft.com^
+||functional.events.data.microsoft.com^
+||self.events.data.microsoft.com^
+||browser.events.data.msn.com^
+||telemetry.microsoft.com^
+||telecommand.telemetry.microsoft.com^
+||www.telecommandsvc.microsoft.com^
+||watson.telemetry.microsoft.com^
+||umwatsonc.events.data.microsoft.com^
+||oca.telemetry.microsoft.com^
+||sqm.telemetry.microsoft.com^
+||pipe.aria.microsoft.com^
+||browser.pipe.aria.microsoft.com^
+||dmd.metaservices.microsoft.com^
+||diagtrackactivity.blob.core.windows.net^
+||ceuswatcab01.blob.core.windows.net^
+||ceuswatcab02.blob.core.windows.net^
+||eaus2watcab01.blob.core.windows.net^
+||eaus2watcab02.blob.core.windows.net^
+||weus2watcab01.blob.core.windows.net^
+||weus2watcab02.blob.core.windows.net^
+||telecommandstorageprod.blob.core.windows.net^
+
+! ===== 五、小组件 / 新闻 / 广告 / 天气 / 地图 / 字体 =====
+! 图片与内容 CDN，是后台流量的大头；拦后小组件与资讯流不再加载
+||msn.com^
+||arc.msn.com^
+||ads.msn.com^
+||activation.msn.com^
+||api.msn.com^
+||assets.msn.com^
+||c.msn.com^
+||ntp.msn.com^
+||srtb.msn.com^
+||staticview.msn.com^
+||windows.msn.com^
+||windows.msn.cn^
+||img-s-msn-com.akamaized.net^
+||img-prod-cms-rt-microsoft-com.akamaized.net^
+||ris.api.iris.microsoft.com^
+||fd.api.iris.microsoft.com^
+||widgetcdn.azureedge.net^
+||widgetservice.azurefd.net^
+||prod-azurecdn-akamai-iris.azureedge.net^
+||fp-afd-nocache-ccp.azureedge.net^
+||edgeassetservice.azureedge.net^
+||creativecdn.com^
+! -- Bing / 广告 CDN --
+||appex.bing.com^
+||c.bing.com^
+||th.bing.com^
+||r.bing.com^
+||business.bing.com^
+||fp.msedge.net^
+||c-ring.msedge.net^
+||i-ring.msedge.net^
+||s-ring.msedge.net^
+||dual-s-ring.msedge.net^
+||a-ring-fallback.msedge.net^
+! -- 天气磁贴 / 地图 / 流式字体 --
+||cdn.onenote.net^
+||tile-service.weather.microsoft.com^
+||weathermapdata.blob.core.windows.net^
+||inference.location.live.net^
+||maps.windows.com^
+||virtualearth.net^
+||ecn.dev.virtualearth.net^
+||ecn-us.dev.virtualearth.net^
+||fs.microsoft.com^
+
+! ===== 六、Microsoft Store / 动态磁贴 / WNS 推送 =====
+||storeedgefd.dsx.mp.microsoft.com^
+||livetileedge.dsx.mp.microsoft.com^
+||displaycatalog.mp.microsoft.com^
+||storecatalogrevocation.storequality.microsoft.com^
+||storequality.microsoft.com^
+||manage.devcenter.microsoft.com^
+||share.microsoft.com^
+||wns.windows.com^
+
+! ===== 七、OneDrive 同步 =====
+! 拦后云文件不再上传下载；还在用 OneDrive 就删掉本组
+||onedrive.live.com^
+||skyapi.onedrive.live.com^
+||storage.live.com^
+||oneclient.sfx.ms^
+||g.live.com^
+
+! ===== 八、Office / 新 Outlook / Teams 内容与遥测 CDN =====
+||officecdn.microsoft.com^
+||cdn.office.net^
+||res.cdn.office.net^
+||static.microsoft^
+||officeclient.microsoft.com^
+||odc.officeapps.live.com^
+||blobs.officehome.msocdn.com^
+||officehomeblobs.blob.core.windows.net^
+||ecs.nel.measure.office.net^
+||outlookmobile-office365-tas.msedge.net^
+||config.teams.microsoft.com^
+||teams.events.data.microsoft.com^
+||statics.teams.cdn.live.net^
+
+! ===== 九、Xbox / PC Game Pass 游戏下载 =====
+! 单款游戏可达数十 GB，不玩游戏建议保留本组
+||xboxlive.com^
+||xboxlive.cn^
+||assets1.xboxlive.com^
+||assets1.xboxlive.cn^
+||dlassets-ssl.xboxlive.com^
+||da.xboxservices.com^
+||xboxservices.com^
+
+! ===== 十、Defender 云保护 / 智能安全相关域名 =====
+||wdcp.microsoft.com^
+||wdcpalt.microsoft.com^
+||wd.microsoft.com^
+||fpt.dfp.microsoft.com^
+
+! ------------------------------------------------------------
+! 提醒：全量拦截会一并停掉安全补丁、驱动固件、病毒定义与商店更新，请自行权衡
