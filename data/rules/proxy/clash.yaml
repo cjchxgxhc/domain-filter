@@ -1,5 +1,5 @@
 # 所有需要被代理分流的域名。
-# 适用：Clash  规则数：23,861
+# 适用：Clash  规则数：23,859
 #
 payload:
   - +.000webhost.com
@@ -1206,6 +1206,7 @@ payload:
   - +.aliaswavefront.com
   - +.alibabacloud.com
   - +.alibabacloud.com.hk
+  - +.alibabacloudsso.com
   - +.alicesoft.com
   - +.alicloud.com
   - +.aliengu.com
@@ -3030,7 +3031,6 @@ payload:
   - +.benefitsforeveryworld.com
   - +.bengalisexvideos.com
   - +.benliton.com
-  - +.bentley
   - +.bentobox.tv
   - +.beric.me
   - +.berkanawireless.com
@@ -4099,6 +4099,7 @@ payload:
   - +.bybit.biz
   - +.bybit.cloud
   - +.bybit.com
+  - +.bybit.org
   - +.bybitglobal.com
   - +.bycbe.com
   - +.bycsi.com
@@ -5495,7 +5496,6 @@ payload:
   - +.daboja18.com
   - +.dabr.me
   - +.dabr.mobi
-  - +.dabur
   - +.dacebook.com
   - +.dachix.com
   - +.dad
@@ -6446,7 +6446,6 @@ payload:
   - +.dungeonkeeper.cn
   - +.dungeonkeeper.com
   - +.dungeonkeeper.com.cn
-  - +.dunlop
   - +.dunyabulteni.net
   - +.duolaapian126.xyz
   - +.duolaapian127.xyz
@@ -7839,6 +7838,7 @@ payload:
   - +.fetnet.net
   - +.fevernet.com
   - +.ffacebook.com
+  - +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
   - +.ffddff.com
   - +.fffdm.com
   - +.fffucked.com
@@ -9811,7 +9811,6 @@ payload:
   - +.helpshift.com
   - +.helpuyghursnow.org
   - +.helpzhuling.org
-  - +.helsinki
   - +.hembed.com
   - +.hentai-ani.me
   - +.hentai-archive.com
@@ -12030,7 +12029,6 @@ payload:
   - +.junefourth-20.net
   - +.jungleheart.com
   - +.junglobal.net
-  - +.juniper
   - +.juoaa.com
   - +.jupyter.org
   - +.justav.net
@@ -12443,7 +12441,6 @@ payload:
   - +.lamer
   - +.lamrim.com
   - +.lanasbigboobs.com
-  - +.lancaster
   - +.landofhope.tv
   - +.landrover
   - +.langchain.com
@@ -12735,7 +12732,6 @@ payload:
   - +.linuxmint.com
   - +.linuxtoy.org
   - +.lionsroar.com
-  - +.lipsy
   - +.lipuman.com
   - +.liquid.com
   - +.liquiditytp.com
@@ -14675,7 +14671,6 @@ payload:
   - +.nationsonline.org
   - +.nationthailand.com
   - +.nationwide.com
-  - +.natura
   - +.naturalvoices.com
   - +.nature.com
   - +.naturemag.org
@@ -15688,6 +15683,7 @@ payload:
   - +.open.com.hk
   - +.openai.com
   - +.openai.org
+  - +.openaimerge.com
   - +.openallweb.com
   - +.openamt.com
   - +.openapiplatform.com
@@ -16193,6 +16189,7 @@ payload:
   - +.paysitesreviews.net
   - +.paywb.com
   - +.payypal.com
+  - +.payzonaecom.com
   - +.pbabes.com
   - +.pbjar1205.pro
   - +.pbs.org
@@ -17012,7 +17009,6 @@ payload:
   - +.practivate.adobe.ipp
   - +.practivate.adobe.newoa
   - +.practivate.adobe.ntp
-  - +.pramerica
   - +.prasannatech.net
   - +.praxi
   - +.prayforchina.net
@@ -17307,6 +17303,7 @@ payload:
   - +.qgadmin.qatp1.net
   - +.qgadmin.qcpp1.net
   - +.qgadmin.qpdp1.net
+  - +.qgcmz.com
   - +.qhigh.com
   - +.qi-gong.me
   - +.qiandao.today
@@ -17675,7 +17672,6 @@ payload:
   - +.redotpay.com
   - +.redpornpictures.com
   - +.redsexhub.com
-  - +.redstone
   - +.redteenporn.com
   - +.redtub3xxx.com
   - +.redtube.blog
@@ -18312,6 +18308,7 @@ payload:
   - +.seaporn.org
   - +.seapuff.com
   - +.search.com
+  - +.searchgpt.com
   - +.searchlightpictures.com
   - +.searchtruth.com
   - +.searx.me
@@ -18670,7 +18667,6 @@ payload:
   - +.sharpdaily.com.hk
   - +.sharpdaily.hk
   - +.shat-tibet.com
-  - +.shaw
   - +.shazam.com
   - +.shdd.ink
   - +.shedevrum.com
@@ -22006,6 +22002,7 @@ payload:
   - +.waccas.com
   - +.waffle1999.com
   - +.wahas.com
+  - +.waifulabs.com
   - +.waigaobu.com
   - +.waikeung.org
   - +.wailaike.net
@@ -22467,7 +22464,6 @@ payload:
   - +.wolfatbestbuy.net
   - +.wolfax.com
   - +.wolframalpha.com
-  - +.wolterskluwer
   - +.wolterskluwer.com
   - +.womany.net
   - +.womensnikeshox.com
@@ -22561,6 +22557,7 @@ payload:
   - +.wsjplus.com
   - +.wsjshop.com
   - +.wsjwine.com
+  - +.wsot2022.com
   - +.wtbn.org
   - +.wtc
   - +.wtf
@@ -22976,6 +22973,7 @@ payload:
   - +.xn--s9brj9c
   - +.xn--sgt856gbjl.cc
   - +.xn--sjqr38j.com
+  - +.xn--tiq30f9x7a5ym3tz.com
   - +.xn--tkry91n.com
   - +.xn--u2u927b.com
   - +.xn--ubt498knmf.com

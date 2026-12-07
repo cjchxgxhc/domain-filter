@@ -1,5 +1,5 @@
 # 修复可能被proxy组错误分流的直连域名。
-# 适用：Clash  规则数：891
+# 适用：Clash  规则数：886
 #
 payload:
   - +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
@@ -102,7 +102,6 @@ payload:
   - +.a.e.f.ip6.arpa
   - +.aadrm.cn
   - +.acctcdn.msftauth.net
-  - +.acl4.ssr
   - +.adguardteam.github.io
   - +.adrules.top
   - +.aggresmart.com
@@ -185,7 +184,6 @@ payload:
   - +.bj1.api.bing.com
   - +.blueaggrestore.com
   - +.bluecloudprod.com
-  - +.board.zash.run.place
   - +.cdn.nintendo.net
   - +.cegid-cloud.cn
   - +.chinacloud-mobile.cn
@@ -407,7 +405,6 @@ payload:
   - +.orayimg.com
   - +.outlook.cn
   - +.outlook.com
-  - +.p.to
   - +.pbiwebcontent.cn
   - +.peiluyou.com
   - +.phicomm.me
@@ -880,7 +877,6 @@ payload:
   - +.uu.163.com
   - +.wargaming.net
   - +.wggames.cn
-  - +.wifi.cmcc
   - +.windowsazure.cn
   - +.windowsazurestatus.cn
   - +.wotgame.cn
@@ -891,5 +887,4 @@ payload:
   - +.xtratime.qcomgeo2.com
   - +.y.qq.com
   - +.yacd.metacubex.one
-  - +.zephyruso.github.io
   - +.zte.home
