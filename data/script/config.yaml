@@ -151,7 +151,7 @@ ads_big:
 ads_adguard_home:
   title: Ads For AdGuard Home
   description: adguard home 支持最好的无正则规则。
-  formats: [adblock, smartdns]
+  formats: [adblock, smartdns, domain]
   rules:
     - type: add
       source:
