@@ -1,6 +1,6 @@
 开始执行
 下载并提取（25 个源）...
-完成：25 个成功，0 个失败，耗时 0.56s
+完成：25 个成功，0 个失败，耗时 1.02s
 读取本地文件（7 个）...
   OK data/self/ads/useless_suffix.txt：2,860 条 [common]
   OK data/self/ads/whitelist.txt：69 条 [common]
@@ -42,25 +42,25 @@
 处理规则组：ads_hagezi (ads_hagezi)
 ======================================================================
   |  rules[0] type=add
-  |    url：124,366 <- https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt
-  |    共 124,366 条
-  |    -> 加入 124,366（合计 124,366）
+  |    url：122,907 <- https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt
+  |    共 122,907 条
+  |    -> 加入 122,907（合计 122,907）
   |  rules[1] type=discard_suffix
   |    url：109,978 <- https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/ChinaTest/ChinaTest.list
   |    共 109,978 条
-  |    -> 后缀丢弃 3,495（剩余 120,871）
-  |  完毕，共 120,871 条
-  `- 不输出（无 formats），耗时 0.08s
+  |    -> 后缀丢弃 3,460（剩余 119,447）
+  |  完毕，共 119,447 条
+  `- 不输出（无 formats），耗时 0.10s
 ======================================================================
 处理规则组：ads_white_lite (ads_white_lite)
 ======================================================================
   |  rules[0] type=add
   |    local：69 <- data/self/ads/whitelist.txt
-  |    url：3,628 <- https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh.txt
+  |    url：3,589 <- https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh.txt
   |    url：13 <- https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/refs/heads/master/discretion/anv.txt
-  |    共 3,677 条
-  |    -> 加入 3,677（合计 3,677）
-  |  完毕，共 3,677 条
+  |    共 3,638 条
+  |    -> 加入 3,638（合计 3,638）
+  |  完毕，共 3,638 条
   `- 不输出（无 formats），耗时 0.00s
 ======================================================================
 处理规则组：ads_white (ads_white)
@@ -76,10 +76,10 @@
   |    共 6 条
   |    -> 精确丢弃 6（剩余 732）
   |  rules[2] type=add
-  |    @ads_white_lite：3,677
-  |    共 3,677 条
-  |    -> 加入 3,677（合计 4,409）
-  |  完毕，共 4,409 条
+  |    @ads_white_lite：3,638
+  |    共 3,638 条
+  |    -> 加入 3,638（合计 4,370）
+  |  完毕，共 4,370 条
   `- 不输出（无 formats），耗时 0.00s
 ======================================================================
 处理规则组：ads_lite (ads_lite)
@@ -89,8 +89,8 @@
   |    共 977 条
   |    -> 加入 977（合计 977）
   |  rules[1] type=discard_parent
-  |    @ads_white_lite：3,677
-  |    共 3,677 条
+  |    @ads_white_lite：3,638
+  |    共 3,638 条
   |    -> 父域名反向丢弃 4（剩余 973）
   |  完毕，共 973 条
   `- 不输出（无 formats），耗时 0.00s
@@ -104,8 +104,8 @@
   |    共 22,784 条
   |    -> 加入 22,784（合计 22,784）
   |  rules[1] type=discard_parent
-  |    @ads_white：4,409
-  |    共 4,409 条
+  |    @ads_white：4,370
+  |    共 4,370 条
   |    -> 父域名反向丢弃 194（剩余 22,590）
   |  完毕，共 22,590 条
   `- 不输出（无 formats），耗时 0.02s
@@ -114,44 +114,45 @@
 ======================================================================
   |  rules[0] type=add
   |    url：17,131 <- https://raw.githubusercontent.com/lingeringsound/10007/refs/heads/main/reward
-  |    url：108,784 <- https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
-  |    共 121,564 条
-  |    -> 加入 121,564（合计 121,564）
+  |    url：110,033 <- https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
+  |    共 122,812 条
+  |    -> 加入 122,812（合计 122,812）
   |  rules[1] type=discard_parent
-  |    @ads_white：4,409
+  |    @ads_white：4,370
   |    @ads_useless：2,881
-  |    共 7,290 条
-  |    -> 父域名反向丢弃 702（剩余 120,862）
-  |  完毕，共 120,862 条
-  `- 不输出（无 formats），耗时 0.09s
+  |    共 7,251 条
+  |    -> 父域名反向丢弃 883（剩余 121,929）
+  |  完毕，共 121,929 条
+  `- 不输出（无 formats），耗时 0.11s
 ======================================================================
 处理规则组：Ads For AdGuard Home (ads_adguard_home)
 ======================================================================
   |  rules[0] type=add
   |    @ads_lite：973
   |    @ads：22,590
-  |    @ads_big：120,862
-  |    共 126,296 条
-  |    -> 加入 126,296（合计 126,296）
-  |  完毕，共 126,296 条
-  |  子域去重：移除 11,834
-  OK adblock.txt（114,462 条（去重））
-  OK smartdns.conf（114,462 条（去重））
-  `- 输出 114,462 条，耗时 0.29s
+  |    @ads_big：121,929
+  |    共 127,231 条
+  |    -> 加入 127,231（合计 127,231）
+  |  完毕，共 127,231 条
+  |  子域去重：移除 11,830
+  OK adblock.txt（115,401 条（去重））
+  OK smartdns.conf（115,401 条（去重））
+  OK domain.txt（127,231 条）
+  `- 输出 115,401 条，耗时 0.37s
 ======================================================================
 处理规则组：Ads Proxy (ads_proxy)
 ======================================================================
   |  rules[0] type=add
   |    @ads_lite：973
   |    @ads：22,590
-  |    @ads_big：120,862
-  |    @ads_hagezi：120,871
-  |    共 217,547 条
-  |    -> 加入 217,547（合计 217,547）
-  |  完毕，共 217,547 条
-  |  子域去重：移除 16,329
-  OK clash.yaml（201,218 条（去重））
-  `- 输出 201,218 条，耗时 0.45s
+  |    @ads_big：121,929
+  |    @ads_hagezi：119,447
+  |    共 216,567 条
+  |    -> 加入 216,567（合计 216,567）
+  |  完毕，共 216,567 条
+  |  子域去重：移除 16,246
+  OK clash.yaml（200,321 条（去重））
+  `- 输出 200,321 条，耗时 0.60s
 ======================================================================
 处理规则组：Ads Hosts (ads_hosts)
 ======================================================================
@@ -163,7 +164,7 @@
   |    -> 加入 15,756（合计 15,756）
   |  完毕，共 15,756 条
   OK hosts.txt（15,756 条）
-  `- 输出 15,756 条，耗时 0.06s
+  `- 输出 15,756 条，耗时 0.05s
 ======================================================================
 处理规则组：Proxy (proxy)
 ======================================================================
@@ -198,28 +199,28 @@
   |  完毕，共 963 条
   |  子域去重：移除 77
   OK clash.yaml（886 条（去重））
-  `- 输出 886 条，耗时 0.04s
+  `- 输出 886 条，耗时 0.05s
 ======================================================================
 处理 Adblock 聚合组：Adblock Extra Rules (adblock_extra)
 ======================================================================
-  |  https://filters.adtidy.org/extension/ublock/filters/2_optimized.txt：元素 16,473（通用 2,592/域名限定 13,881），网络 5,456，丢弃纯域名 19,284
-  |  https://filters.adtidy.org/extension/ublock/filters/11_optimized.txt：元素 6,492（通用 33/域名限定 6,459），网络 621，丢弃纯域名 903
-  |  https://filters.adtidy.org/extension/ublock/filters/17.txt：元素 1（通用 0/域名限定 1），网络 2,756，丢弃纯域名 0
-  |  https://easylist.to/easylist/easyprivacy.txt：元素 46（通用 2/域名限定 44），网络 9,544，丢弃纯域名 47,388
-  |  https://filters.adtidy.org/extension/ublock/filters/4_optimized.txt：元素 10,842（通用 934/域名限定 9,908），网络 438，丢弃纯域名 1
-  |  https://filters.adtidy.org/extension/ublock/filters/224.txt：元素 8,418（通用 793/域名限定 7,625），网络 6,563，丢弃纯域名 5,850
-  OK adblock.txt（67,605 条，丢弃纯域名 73,426）
-  `- 完毕，耗时 1.90s
+  |  https://filters.adtidy.org/extension/ublock/filters/2_optimized.txt：元素 16,780（通用 2,632/域名限定 14,148），网络 5,534，丢弃纯域名 19,822
+  |  https://filters.adtidy.org/extension/ublock/filters/11_optimized.txt：元素 6,500（通用 33/域名限定 6,467），网络 621，丢弃纯域名 904
+  |  https://filters.adtidy.org/extension/ublock/filters/17.txt：元素 1（通用 0/域名限定 1），网络 2,757，丢弃纯域名 0
+  |  https://easylist.to/easylist/easyprivacy.txt：元素 47（通用 2/域名限定 45），网络 9,547，丢弃纯域名 47,413
+  |  https://filters.adtidy.org/extension/ublock/filters/4_optimized.txt：元素 10,869（通用 933/域名限定 9,936），网络 439，丢弃纯域名 1
+  |  https://filters.adtidy.org/extension/ublock/filters/224.txt：元素 8,421（通用 796/域名限定 7,625），网络 6,566，丢弃纯域名 5,878
+  OK adblock.txt（68,036 条，丢弃纯域名 74,018）
+  `- 完毕，耗时 2.58s
 ======================================================================
 处理 Adblock 聚合组：AdGuard Home Extra Rules (adground_home_extra)
 ======================================================================
-  |  https://anti-ad.net/easylist.txt：元素 0（通用 0/域名限定 0），网络 199，丢弃纯域名 94,889
+  |  https://anti-ad.net/easylist.txt：元素 0（通用 0/域名限定 0），网络 199，丢弃纯域名 96,141
   |  https://raw.githubusercontent.com/afwfv/DD-AD/refs/heads/main/rule/DD-AD.txt：元素 56（通用 56/域名限定 0），网络 300，丢弃纯域名 464
-  OK adblock.txt（554 条，丢弃纯域名 95,353）
-  `- 完毕，耗时 0.28s
+  OK adblock.txt（554 条，丢弃纯域名 96,605）
+  `- 完毕，耗时 0.20s
 ================================================================================
 生成 README
 ================================================================================
 ================================================================================
-OK 完成，总耗时 3.94s
+OK 完成，总耗时 5.29s
 ================================================================================

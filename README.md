@@ -1,11 +1,11 @@
 # Domain Filter
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--07_10:14:19-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--10_00:10:02-brightgreen?style=flat-square)
 
 ## 规则列表
 
 - **Ads For AdGuard Home** — adguard home 支持最好的无正则规则。  
-  `AdBlock - SmartDNS` - [查看详情](data/rules/ads_adguard_home)
+  `AdBlock - SmartDNS - Domain` - [查看详情](data/rules/ads_adguard_home)
 - **Ads Proxy** — 适用于代理程序。  
   `Clash` - [查看详情](data/rules/ads_proxy)
 - **Ads Hosts** — hosts格式。  
@@ -19,5 +19,5 @@
 - **AdGuard Home Extra Rules** — 白名单和正则规则。  
   `Adblock` - [查看详情](data/rules/adground_home_extra)
 
-*2026-12-07 10:14:19 (CST)*
+*2026-12-10 00:10:02 (CST)*
 
