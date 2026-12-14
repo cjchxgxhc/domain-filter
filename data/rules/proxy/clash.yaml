@@ -1,5 +1,5 @@
 # 所有需要被代理分流的域名。
-# 适用：Clash  规则数：23,859
+# 适用：Clash  规则数：23,863
 #
 payload:
   - +.000webhost.com
@@ -4053,6 +4053,7 @@ payload:
   - +.buycheapbeatsdreuk.com
   - +.buydrdrebeatbox.com
   - +.buyfast-paysmart.net
+  - +.buygpt.pro
   - +.buyingfacebooklikes.com
   - +.buyitnow.com
   - +.buyitnow.net
@@ -17403,6 +17404,7 @@ payload:
   - +.qvodzy.org
   - +.qwant.com
   - +.qwapi.com
+  - +.qwen.com
   - +.qx.net
   - +.qxbbs.org
   - +.qysg.cc
@@ -19477,6 +19479,7 @@ payload:
   - +.stcgroup
   - +.stcroixmosquito.com
   - +.stcroixmosquitoproject.com
+  - +.stdtime.gov.hk
   - +.steam-api.com
   - +.steam-chat.com
   - +.steam.apac.qtlglb.com
@@ -20452,6 +20455,7 @@ payload:
   - +.tiltbrush.com
   - +.timdir.com
   - +.time.com
+  - +.time.hko.hk
   - +.timefxapp.com
   - +.timeinc.net
   - +.timelinestoryteller.com

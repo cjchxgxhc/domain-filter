@@ -4,8 +4,8 @@
 ! Homepage: https://github.com/cjchxgxhc/domain-filter
 ! Expires: 7 days (update frequency)
 ! Element hiding rules: 56 (generic: 56, domain-specific: 0)
-! URL / network rules: 498
-! Pure domain-block rules excluded: 96,605
+! URL / network rules: 497
+! Pure domain-block rules excluded: 96,070
 !
 !----------------------------------------------------------------------------!
 ! Element hiding rules (generic rules first)
@@ -156,7 +156,6 @@
 /^(\S+\.)?9377[a-z0-9]{2}\.com$/$dnstype=A
 /^(\S+\.)?ad(s?[\d]+|m|s)?\.[0-9\-a-z]+\./$denyallow=nucdn.net|azureedge.net|alibabacorp.com|alibabadns.com
 @@||ad.vivo.com.cn^
-@@||ads.alafish.cn^
 @@||ads.atmosphere.copernicus.eu^
 @@||ads.cs.washington.edu^
 @@||ads.doordash.com^

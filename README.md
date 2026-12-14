@@ -1,6 +1,6 @@
 # Domain Filter
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--10_00:10:02-brightgreen?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--14_17:20:18-brightgreen?style=flat-square)
 
 ## 规则列表
 
@@ -19,5 +19,5 @@
 - **AdGuard Home Extra Rules** — 白名单和正则规则。  
   `Adblock` - [查看详情](data/rules/adground_home_extra)
 
-*2026-12-10 00:10:02 (CST)*
+*2026-12-14 17:20:18 (CST)*
 
