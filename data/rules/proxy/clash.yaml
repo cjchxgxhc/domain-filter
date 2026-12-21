@@ -1,5 +1,5 @@
 # 所有需要被代理分流的域名。
-# 适用：Clash  规则数：23,863
+# 适用：Clash  规则数：24,082
 #
 payload:
   - +.000webhost.com
@@ -156,6 +156,7 @@ payload:
   - +.1bigclub.com
   - +.1bokeponline.top
   - +.1classtube.com
+  - +.1cooldns.com
   - +.1drv.com
   - +.1dumb.com
   - +.1e100.net
@@ -338,6 +339,7 @@ payload:
   - +.4chan.com
   - +.4chan.org
   - +.4channel.org
+  - +.4cloud.click
   - +.4club.com
   - +.4dq.com
   - +.4ebaytraders.com
@@ -641,6 +643,7 @@ payload:
   - +.a0pple.net
   - +.a1av.xyz
   - +.a2z.com
+  - +.a2z.org.cn
   - +.a7sex.com
   - +.aa1141.com
   - +.aa1142.com
@@ -706,8 +709,10 @@ payload:
   - +.academynetriders.com
   - +.acast.com
   - +.accbusiness.com
+  - +.accdn.com.cn
   - +.accenture
   - +.acces-vod.com
+  - +.accesscam.org
   - +.accessfacebookfromschool.com
   - +.accim.org
   - +.accomable.com
@@ -778,6 +783,7 @@ payload:
   - +.adblockcdn.com
   - +.adblockplus.org
   - +.adcex.com
+  - +.adcommerce.cn
   - +.adcommerce.tv
   - +.addthis.com
   - +.addthiscdn.com
@@ -801,6 +807,7 @@ payload:
   - +.adhelpnews.com
   - +.adidas-archive.org
   - +.adidas-group.com
+  - +.adidas.cn
   - +.adidas.co
   - +.adidas.com
   - +.adidas.com.cn
@@ -815,6 +822,7 @@ payload:
   - +.adidashockey.com
   - +.adidasmotorsport.com
   - +.adidassailing.com
+  - +.adidasspecialtysports.cn
   - +.adidastabletennis.com
   - +.adidasusnews.com
   - +.adinst.com
@@ -1106,6 +1114,8 @@ payload:
   - +.akadns.com
   - +.akadns.net
   - +.akadns6.net
+  - +.akadns88.net
+  - +.akadns99.net
   - +.akaeai.com
   - +.akafms.net
   - +.akagtm.org
@@ -1163,7 +1173,10 @@ payload:
   - +.akastream.net
   - +.akatns.net
   - +.akatsukiworks.com
+  - +.akcdn.com.cn
   - +.akdn
+  - +.aki-game.net
+  - +.aki-game2.net
   - +.akiba-online.com
   - +.akiba-souken.com
   - +.akiba-web.com
@@ -1187,6 +1200,7 @@ payload:
   - +.alexanderstreet.com
   - +.alexlur.org
   - +.alfa.me
+  - +.alfabank.sale
   - +.alfera.com.hk
   - +.alforattv.net
   - +.alfredapp.com
@@ -1278,6 +1292,7 @@ payload:
   - +.alphabet.net.cn
   - +.alphabetfinance.net
   - +.alphaporno.com
+  - +.alphassl.com
   - +.alphaxiv.org
   - +.alphera-finance.com.hk
   - +.alphera.com
@@ -1380,6 +1395,7 @@ payload:
   - +.amazonauthorinsights.com
   - +.amazonaws-china.com
   - +.amazonaws.biz
+  - +.amazonaws.cn
   - +.amazonaws.com
   - +.amazonaws.com.cn
   - +.amazonaws.info
@@ -1420,7 +1436,9 @@ payload:
   - +.amazonvideo.cc
   - +.amazonvideo.com
   - +.amazonvideodirect.com
+  - +.amazonwebservices.cn
   - +.amazonwebservices.com
+  - +.amazonwebservices.com.cn
   - +.amazonworkdocs.cn
   - +.amazonworkdocs.com
   - +.amazonworkdocs.com.cn
@@ -1477,6 +1495,10 @@ payload:
   - +.amz123.com
   - +.amzn.asia
   - +.amzn.com
+  - +.amzndns-cn.biz
+  - +.amzndns-cn.cn
+  - +.amzndns-cn.com
+  - +.amzndns-cn.net
   - +.amzndns.com
   - +.amzndns.net
   - +.amzndns.org
@@ -1691,6 +1713,8 @@ payload:
   - +.apowersoft.cn
   - +.apowersoft.com
   - +.app
+  - +.app-ads-services.com
+  - +.app-analytics-services-att.com
   - +.app-analytics-services.com
   - +.app-dynamics.com
   - +.app-measurement-cn.com
@@ -1710,6 +1734,7 @@ payload:
   - +.appdynamics.org
   - +.appe-store.com
   - +.appexchange.com
+  - +.appforebay.cn
   - +.appget.com
   - +.appl-e.com
   - +.appl.com
@@ -1884,6 +1909,7 @@ payload:
   - +.appyq.com
   - +.apress.com
   - +.aps.org
+  - +.aptdn.net
   - +.aptoide.com
   - +.apture.com
   - +.apyle.com
@@ -1904,6 +1930,7 @@ payload:
   - +.arabysexy.mobi
   - +.aramco
   - +.arcadewank.com
+  - +.arcane.com
   - +.arcgis.com
   - +.arcgisonline.com
   - +.architectural-cadcam.com
@@ -1973,6 +2000,7 @@ payload:
   - +.asebay.com
   - +.asexdoll.com
   - +.asextube.net
+  - +.asfiovnxocqpcry.com.cn
   - +.asha.org
   - +.ashemaletube.com
   - +.ashemaletv.com
@@ -2408,10 +2436,14 @@ payload:
   - +.awflapp.top
   - +.awjq.cc
   - +.aws
+  - +.aws-border.cn
+  - +.aws-icp-domain-manager.cn
   - +.aws-iot-hackathon.com
   - +.aws.com
   - +.awsapprunner.com
+  - +.awsapps.cn
   - +.awsapps.com
+  - +.awsapps.com.cn
   - +.awsautopilot.com
   - +.awsautoscaling.com
   - +.awsbraket.com
@@ -2425,6 +2457,7 @@ payload:
   - +.awsloft-johannesburg.com
   - +.awsloft-stockholm.com
   - +.awssecworkshops.com
+  - +.awsstatic.cn
   - +.awsstatic.com
   - +.awsthinkbox.com
   - +.awstrack.me
@@ -2573,6 +2606,7 @@ payload:
   - +.bandcamp.com
   - +.bandgirlz.com
   - +.bandisoft.com
+  - +.bandletale.com
   - +.bandpage.com
   - +.bandwagonhost.com
   - +.bang-dream.com
@@ -2721,7 +2755,9 @@ payload:
   - +.beaconevents.com
   - +.bearteach.com
   - +.beascoremodel.com
+  - +.beastgames.com
   - +.beastiegals.com
+  - +.beastphilanthropy.org
   - +.beastysexlinks.com
   - +.beastythumbs.com
   - +.beatbd.com
@@ -3919,6 +3955,8 @@ payload:
   - +.brother
   - +.brotli.org
   - +.brourou.com
+  - +.browser-intake-datadoghq.com
+  - +.browser.events.data.msn.cn
   - +.browser.kagi.com
   - +.browser.run
   - +.browserleaks.com
@@ -3992,6 +4030,7 @@ payload:
   - +.bullog.org
   - +.bullogger.com
   - +.bululusexdoll.com
+  - +.bumbleshrimp.com
   - +.bumingbai.net
   - +.bumpshare.com
   - +.bumptop.com
@@ -4198,6 +4237,7 @@ payload:
   - +.camcam.cc
   - +.camdolls.com
   - +.camduct.com
+  - +.camdvr.org
   - +.camelot-europe.com
   - +.camelotherald.com
   - +.camelotherald.net
@@ -4305,6 +4345,7 @@ payload:
   - +.cartoonville.net
   - +.cas.org
   - +.casa
+  - +.casacam.net
   - +.casadeltibetbcn.org
   - +.case
   - +.cash2.com
@@ -4489,7 +4530,12 @@ payload:
   - +.certinomis.com
   - +.cervical-exam.com
   - +.cf
+  - +.cf-china.info
   - +.cf-ipfs.com
+  - +.cf-ns.com
+  - +.cf-ns.net
+  - +.cf-ns.site
+  - +.cf-ns.tech
   - +.cf-vanguard.com
   - +.cfa
   - +.cfake.com
@@ -4502,6 +4548,10 @@ payload:
   - +.cfna.com
   - +.cfr.org
   - +.cfsh99.com
+  - +.cftest5.cn
+  - +.cftest6.cn
+  - +.cftest7.com
+  - +.cftest8.com
   - +.cftfc.com
   - +.cfwives.com
   - +.cg
@@ -4890,7 +4940,6 @@ payload:
   - +.click-sec.com
   - +.click-url.com
   - +.clickserve.cc-dt.com
-  - +.clickserver.googleads.com
   - +.clien.net
   - +.client-api.arkoselabs.com
   - +.climate-server.com
@@ -4925,6 +4974,7 @@ payload:
   - +.cloudconvert.com
   - +.cloudcraze.com
   - +.cloudcredibility.com
+  - +.cloudflare-cn.com
   - +.cloudflare-dns.com
   - +.cloudflare-ech.com
   - +.cloudflare-esni.com
@@ -4937,28 +4987,40 @@ payload:
   - +.cloudflare.pay
   - +.cloudflare.tv
   - +.cloudflareaccess.com
+  - +.cloudflareanycast.net
   - +.cloudflareapps.com
   - +.cloudflarebolt.com
   - +.cloudflarebrowser.com
   - +.cloudflarechallenge.com
+  - +.cloudflarechina.cn
   - +.cloudflareclient.com
+  - +.cloudflarecn.net
   - +.cloudflarecp.com
+  - +.cloudflareglobal.net
+  - +.cloudflareinsights-cn.com
   - +.cloudflareinsights.com
   - +.cloudflareok.com
   - +.cloudflarepartners.com
+  - +.cloudflareperf.com
   - +.cloudflareportal.com
   - +.cloudflarepreview.com
+  - +.cloudflareprod.com
   - +.cloudflareregistrar.com
   - +.cloudflareresearch.com
   - +.cloudflareresolve.com
   - +.cloudflaressl.com
+  - +.cloudflarestaging.com
   - +.cloudflarestatus.com
   - +.cloudflarestorage.com
+  - +.cloudflarestoragegw.com
   - +.cloudflarestream.com
   - +.cloudflaresupport.com
   - +.cloudflaretest.com
   - +.cloudflarewarp.com
   - +.cloudflareworkers.com
+  - +.cloudfront-cn.net
+  - +.cloudfront-test.cn
+  - +.cloudfront.cn
   - +.cloudfront.com
   - +.cloudfront.net
   - +.cloudfunctions.net
@@ -5138,6 +5200,7 @@ payload:
   - +.comparitech.com
   - +.compass-system.com
   - +.compass-systems.com
+  - +.competetft.com
   - +.compileheart.com
   - +.componentkit.org
   - +.computer.org
@@ -5146,10 +5209,13 @@ payload:
   - +.comsoc.org
   - +.conair.me
   - +.connect-in-canada.com
+  - +.connectcommerce.cn
+  - +.connectcommerce.com.cn
   - +.connectcommerce.hk
   - +.connectcommerce.info
   - +.connectcommerce.tv
   - +.connected-drive.com
+  - +.connectedcommerce.cn
   - +.connectedcommerce.com
   - +.connectedcommerce.tv
   - +.connectionsacademy.com
@@ -5454,6 +5520,8 @@ payload:
   - +.cxacg.com
   - +.cy
   - +.cy22.tv
+  - +.cyber-bay.cn
+  - +.cyber-bay.com.cn
   - +.cyber-bay.info
   - +.cyber-bay.org
   - +.cybercrimecon.com
@@ -5650,6 +5718,9 @@ payload:
   - +.ddns.mobi
   - +.ddns.name
   - +.ddns.net
+  - +.ddnsfree.com
+  - +.ddnsgeek.com
+  - +.ddnsguru.com
   - +.de
   - +.de-rt.com
   - +.de-rt.org
@@ -5740,7 +5811,9 @@ payload:
   - +.delldesignsystem.com
   - +.delldrivers.com
   - +.dellemc.com
+  - +.dellemc.com.cn
   - +.dellemcevents.com
+  - +.dellmobile.cn
   - +.delloutlet.com
   - +.dellpoweredge.com
   - +.dellpowersolutions.com
@@ -5749,6 +5822,7 @@ payload:
   - +.dellsupportcenter.com
   - +.delltechcenter.com
   - +.delltechnologies.com
+  - +.delltechnologies.com.cn
   - +.delltechnologiescapital.com
   - +.delltechnologiesworld.com
   - +.deloitte
@@ -6243,6 +6317,7 @@ payload:
   - +.doubibackup.com
   - +.doubiyunbackup.com
   - +.doubleclick-cn.net
+  - +.doubleclick.cn
   - +.doubleclick.com
   - +.doubleclick.net
   - +.doublethinklab.org
@@ -6520,6 +6595,8 @@ payload:
   - +.dynssl.com
   - +.dynu.com
   - +.dynu.net
+  - +.dynuddns.com
+  - +.dynuddns.net
   - +.dysfz.cc
   - +.dyttapi.com
   - +.dyttapis.com
@@ -6585,6 +6662,7 @@ payload:
   - +.eastturkistancc.org
   - +.eastweek.com.hk
   - +.easy-jtag.com
+  - +.easy-signing.com
   - +.easyanticheat.net
   - +.easybib.com
   - +.easymatureporn.com
@@ -6614,13 +6692,19 @@ payload:
   - +.ebay.cn
   - +.ebay.co.krhe
   - +.ebay.com
+  - +.ebay.com.cn
   - +.ebay.com.hk
+  - +.ebay.net.cn
   - +.ebay.org
+  - +.ebay.org.cn
+  - +.ebay.yn.cn
+  - +.ebay.zj.cn
   - +.ebay25.com
   - +.ebay68.com
   - +.ebaya.com
   - +.ebayads.com
   - +.ebayads.net
+  - +.ebayadvertising.cn
   - +.ebayadvertising.com
   - +.ebayanunsios.net
   - +.ebayauction.com
@@ -6637,7 +6721,9 @@ payload:
   - +.ebaycareers.com
   - +.ebaycdn.net
   - +.ebaychina.net
+  - +.ebayclassifieds.cn
   - +.ebayclassifieds.com
+  - +.ebayclassifieds.com.cn
   - +.ebayclassifieds.info
   - +.ebayclassifieds.org
   - +.ebayclassifieds.tv
@@ -6652,11 +6738,16 @@ payload:
   - +.ebaycourse.com
   - +.ebayd.com
   - +.ebayde.com
+  - +.ebaydesc.cn
+  - +.ebaydesc.com.cn
   - +.ebaydlassifieds.com
+  - +.ebaydns.cn
   - +.ebaydts.com
   - +.ebayedu.com
   - +.ebayeletro.com
+  - +.ebayenterprise.cn
   - +.ebayenterprise.com
+  - +.ebayenterprise.com.cn
   - +.ebayenterprise.info
   - +.ebayenterprise.net
   - +.ebayenterprise.tv
@@ -6690,7 +6781,9 @@ payload:
   - +.ebaymainstreet.com
   - +.ebaymall.com
   - +.ebaymarketplace.net
+  - +.ebaymotors.cn
   - +.ebaymotors.com
+  - +.ebaymotors.com.cn
   - +.ebaymotors.org
   - +.ebaymotorsblog.com
   - +.ebaynow.com
@@ -6704,6 +6797,8 @@ payload:
   - +.ebaypakistan.net
   - +.ebaypark.com
   - +.ebayparts.com
+  - +.ebaypedia.cn
+  - +.ebaypedia.com.cn
   - +.ebayprivacycenter.com
   - +.ebayqq.com
   - +.ebayradio.com
@@ -6712,13 +6807,17 @@ payload:
   - +.ebayshoesstore.com
   - +.ebayshop.com
   - +.ebayshop111.com
+  - +.ebayshopping.cn
+  - +.ebayshopping.com.cn
   - +.ebayshopping.org
   - +.ebaysocial.com
   - +.ebaysoho.com
   - +.ebaysohos.com
+  - +.ebaystatic.cn
   - +.ebaystatic.com
   - +.ebaystore.com
   - +.ebaystore77.com
+  - +.ebaystores.cn
   - +.ebaystyle.com
   - +.ebaysweden.com
   - +.ebayt.com
@@ -6778,6 +6877,7 @@ payload:
   - +.edgedatg.com
   - +.edgefonts.net
   - +.edgekey.net
+  - +.edgekey88.net
   - +.edgemeplease.com
   - +.edgesuite.net
   - +.edicypages.com
@@ -6883,6 +6983,7 @@ payload:
   - +.embs.org
   - +.emc.com
   - +.emcs.org
+  - +.emea-competitiveops.com
   - +.emerald.com
   - +.emerck
   - +.emergingsolutions.com
@@ -7774,6 +7875,7 @@ payload:
   - +.feacbooke.com
   - +.feacebook.com
   - +.feanonlinear.com
+  - +.feastables.com
   - +.featurecam.com
   - +.featuregates.org
   - +.fecbbok.com
@@ -7899,6 +8001,7 @@ payload:
   - +.financetwitter.com
   - +.financialadvisoriq.com
   - +.financialexpress.com
+  - +.financialsoccer.com.cn
   - +.finchvpn.com
   - +.find-apple.com
   - +.findacard.com
@@ -9034,6 +9137,7 @@ payload:
   - +.gigaporn.org
   - +.gigaxvideos.com
   - +.gigjam.com
+  - +.giize.com
   - +.gimy.cc
   - +.gimy.co
   - +.gimy.tv
@@ -9104,6 +9208,7 @@ payload:
   - +.glamourtits.com
   - +.glasamerike.net
   - +.gle
+  - +.gleeze.com
   - +.gleline.com
   - +.glitchprod.com
   - +.glitchproductions.store
@@ -9119,9 +9224,11 @@ payload:
   - +.globalsecurity.org
   - +.globalsign-media.com
   - +.globalsign.cloud
+  - +.globalsign.cn
   - +.globalsign.com
   - +.globalsign.com.hk
   - +.globalsign.net
+  - +.globalsigncdn.com
   - +.globalspec.com
   - +.globaltm.org
   - +.globalvoices.org
@@ -9301,8 +9408,11 @@ payload:
   - +.google.ventures
   - +.googleacquisitionmigration.com
   - +.googleadapis.com
+  - +.googleads-cn.com
+  - +.googleads.com
   - +.googleadservices-cn.com
   - +.googleadservices.com
+  - +.googleadsserving.cn
   - +.googleanalytics.com
   - +.googleapis-cn.com
   - +.googleapis.cn
@@ -9375,6 +9485,7 @@ payload:
   - +.gopivotal.net
   - +.goporngate.com
   - +.goproxing.net
+  - +.goqsystem.com
   - +.goragay.com
   - +.gordonmoore.com
   - +.goreforum.com
@@ -9619,6 +9730,7 @@ payload:
   - +.haitenjp.com
   - +.haiwaikan.com
   - +.half.com
+  - +.half.com.cn
   - +.half.tv
   - +.halfcanada.com
   - +.halfjapan.com
@@ -9983,6 +10095,7 @@ payload:
   - +.hexatronik.com
   - +.hexieshe.com
   - +.hexieshe.xyz
+  - +.hextechmayhem.com
   - +.hexxeh.net
   - +.heydoga.com
   - +.heydouga.com
@@ -10466,6 +10579,7 @@ payload:
   - +.hpsso.com
   - +.hpstore-china.com
   - +.hpstore-emea.com
+  - +.hpstore.cn
   - +.hpstore.com
   - +.hpstore.corpmerchandise.com
   - +.hpstorethailand.com
@@ -11504,6 +11618,7 @@ payload:
   - +.itnel.com
   - +.itools.info
   - +.itripto.com
+  - +.itsacg.com
   - +.itsaol.com
   - +.itsbetterwhenyouwinit.com
   - +.itsfuck.com
@@ -11589,6 +11704,8 @@ payload:
   - +.jandyx.com
   - +.jangmt.com
   - +.janor6.net
+  - +.janrain.biz
+  - +.janrainservices.com
   - +.janwongphoto.com
   - +.japan-forward.com
   - +.japan-illgames.com
@@ -11811,6 +11928,7 @@ payload:
   - +.jessicaturner.com
   - +.jetbrains.cloud
   - +.jetbrains.com
+  - +.jetbrains.com.cn
   - +.jetbrains.net
   - +.jetbrains.org
   - +.jetbrains.space
@@ -12032,6 +12150,7 @@ payload:
   - +.junglobal.net
   - +.juoaa.com
   - +.jupyter.org
+  - +.just-do-it.cn
   - +.justav.net
   - +.justdied.com
   - +.justduckit.com
@@ -12217,6 +12336,8 @@ payload:
   - +.kidc.net
   - +.kidgrid.tv
   - +.kidsnikeshoes.com
+  - +.kijijidns.cn
+  - +.kijijidns.com.cn
   - +.kik.com
   - +.kikdirty.com
   - +.killcovid2021.com
@@ -12343,6 +12464,7 @@ payload:
   - +.kouwobb.com
   - +.kowalczyk.info
   - +.koyeb.com
+  - +.kozow.com
   - +.kp
   - +.kpacg.com
   - +.kphimsex.net
@@ -12399,6 +12521,9 @@ payload:
   - +.kundun1069.com
   - +.kuokgroup
   - +.kurashsultan.com
+  - +.kurogame-service.com
+  - +.kurogame.net
+  - +.kurogames.net
   - +.kurs.expert
   - +.kurtmunger.com
   - +.kusocity.com
@@ -12908,6 +13033,7 @@ payload:
   - +.looporn.com
   - +.looti.net
   - +.lordofultima.com
+  - +.loseyourip.com
   - +.lostbetsgames.com
   - +.lotcrap.com
   - +.lotsawahouse.org
@@ -12915,6 +13041,7 @@ payload:
   - +.lotuslight.org.hk
   - +.louisgray.com
   - +.louisvuitton.com
+  - +.lovableproject.com
   - +.love4porn.com
   - +.love6.tv
   - +.love7.xyz
@@ -12994,6 +13121,7 @@ payload:
   - +.luke54.org
   - +.luluku.pw
   - +.lululu.one
+  - +.lunchly.com
   - +.lunchwithpype.com
   - +.lundbeck
   - +.luoli.info
@@ -13384,11 +13512,14 @@ payload:
   - +.mc
   - +.mcadforums.com
   - +.mcafee.com
+  - +.mcd.cn
   - +.mcd.com
+  - +.mcdchina.net
   - +.mcdindia.com
   - +.mcdindonesia.com
   - +.mcdonalds-online.com
   - +.mcdonalds.com
+  - +.mcdonalds.com.cn
   - +.mcdonalds.com.hk
   - +.mcdonalds.hk
   - +.mcdonaldsapps.com
@@ -13949,11 +14080,13 @@ payload:
   - +.mobilefacebook.com
   - +.mobileicq.com
   - +.mobileinternational.com
+  - +.mobileinternational.com.cn
   - +.mobilemarketo.com
   - +.mobileporngames.com
   - +.mobilepornmovies.com
   - +.mobileread.com
   - +.mobilevrxxx.com
+  - +.mobilism.org
   - +.mobmyanmar.com
   - +.mobypicture.com
   - +.mochajs.org
@@ -14223,6 +14356,9 @@ payload:
   - +.mray.club
   - +.mrbasic.com
   - +.mrbdsm.com
+  - +.mrbeast.store
+  - +.mrbeastburger.com
+  - +.mrbeastjobs.com
   - +.mrbonus.com
   - +.mrchewsasianbeaver.com
   - +.mrcong.com
@@ -14242,6 +14378,7 @@ payload:
   - +.ms365surfaceoffer.com
   - +.ms4dre.com
   - +.msa-it.org
+  - +.msads.net
   - +.msauth.net
   - +.mschallenge2018.com
   - +.msd
@@ -14391,6 +14528,7 @@ payload:
   - +.my9nj.com
   - +.myaccountglobalcash.com
   - +.myactimes.com
+  - +.myadx.net
   - +.myamateurgirls.net
   - +.myamateurtv.com
   - +.myanmar-porn.com
@@ -14570,6 +14708,7 @@ payload:
   - +.myspacecdn.com
   - +.mysql.com
   - +.mystrikingly.com
+  - +.mysynology.net
   - +.mytalkbox.com
   - +.myteamspeak.com
   - +.myteenwebcam.com
@@ -14589,6 +14728,7 @@ payload:
   - +.mywaytopay.net
   - +.mywife.cc
   - +.mywifecuckold.com
+  - +.mywire.org
   - +.mywww.biz
   - +.myxvids.com
   - +.myxxgirl.com
@@ -14759,6 +14899,7 @@ payload:
   - +.nejm.org
   - +.nekoslovakia.net
   - +.nekoxxx.com
+  - +.nelreports.net
   - +.nenastran.com
   - +.nenitas.club
   - +.nentindo.net
@@ -15006,9 +15147,11 @@ payload:
   - +.nike-dunksb.com
   - +.nike-fr.com
   - +.nike-org.com
+  - +.nike-shox.cn
   - +.nike-uk.com
   - +.nike-us.com
   - +.nike-usa.com
+  - +.nike.cn
   - +.nike.com
   - +.nike.com.hk
   - +.nike.hk
@@ -15028,7 +15171,9 @@ payload:
   - +.nikeb.com
   - +.nikebbn.com
   - +.nikebetrue.com
+  - +.nikebetterworld.cn
   - +.nikebetterworld.com
+  - +.nikebetterworld.com.cn
   - +.nikebetterworld.info
   - +.nikebetterworld.net
   - +.nikebetterworld.org
@@ -15036,6 +15181,7 @@ payload:
   - +.nikebuy.com
   - +.nikeby.com
   - +.nikecdn.com
+  - +.nikechina.cn
   - +.nikechosen.com
   - +.nikecloud.com
   - +.nikeclub.com
@@ -15062,10 +15208,13 @@ payload:
   - +.nikefuelband.com
   - +.nikegadgets.com
   - +.nikegenealogy.com
+  - +.nikegolf.cn
   - +.nikegrid.com
   - +.nikehelp.com
   - +.nikehightops.com
   - +.nikehyperdunk.com
+  - +.nikeid.cn
+  - +.nikeid.com.cn
   - +.nikeidshoes.com
   - +.nikeinc.com
   - +.nikeinc.com.cn
@@ -15076,10 +15225,16 @@ payload:
   - +.nikeitaly.com
   - +.nikekd.com
   - +.nikekid.com
+  - +.nikelab.cn
+  - +.nikelab.com.cn
   - +.nikelink.com
+  - +.nikeliuxiang.cn
   - +.nikeliuxiang.com
+  - +.nikeliuxiang.com.cn
   - +.nikelives.com
   - +.nikelunarglide.com
+  - +.nikemall.cn
+  - +.nikemall.com.cn
   - +.nikemarketing.com
   - +.niken7.com
   - +.nikenews.com
@@ -15095,7 +15250,10 @@ payload:
   - +.nikepromax.com
   - +.nikeresponsibility.com
   - +.nikereuseashoe.com
+  - +.nikerunclub.cn
+  - +.nikerunclub.com.cn
   - +.nikerunner.com
+  - +.nikerunning.com.cn
   - +.nikerunningshoes.com
   - +.nikesb.com
   - +.nikesbdunks.net
@@ -15119,6 +15277,7 @@ payload:
   - +.nikesoccercleats.com
   - +.nikesportswear.com
   - +.nikestares.com
+  - +.nikestore.cn
   - +.nikestore.com
   - +.nikestyles.com
   - +.nikeswim.com
@@ -15410,6 +15569,10 @@ payload:
   - +.nvidiagrid.net
   - +.nvquan.org
   - +.nvtongzhisheng.org
+  - +.nwcdcloud.cn
+  - +.nwcdcloud.com.cn
+  - +.nwcddns.cn
+  - +.nwcdinfosec.cn
   - +.nwtca.org
   - +.nwxs8.com
   - +.nxta.org
@@ -15490,6 +15653,7 @@ payload:
   - +.oecd-ilibrary.org
   - +.oed.com
   - +.oekakiskey.com
+  - +.oemssl.cn
   - +.oex.com
   - +.offbeatchina.com
   - +.offerairjordanlebron.com
@@ -15676,6 +15840,7 @@ payload:
   - +.onxxxtube.com
   - +.onxxxvideo.com
   - +.ood.opsource.net
+  - +.ooguy.com
   - +.ooni.org
   - +.oopsforum.com
   - +.ooyala.com
@@ -15684,6 +15849,7 @@ payload:
   - +.open.com.hk
   - +.openai.com
   - +.openai.org
+  - +.openaifoundation.org
   - +.openaimerge.com
   - +.openallweb.com
   - +.openamt.com
@@ -16490,6 +16656,8 @@ payload:
   - +.playporngame.com
   - +.playporngames.com
   - +.playpornogames.com
+  - +.playriftbound.com
+  - +.playruneterra.com
   - +.playsexygame.com
   - +.playshowtv.com
   - +.playstation
@@ -17006,6 +17174,8 @@ payload:
   - +.pppds.com
   - +.pr
   - +.practicalbusinessskills.com
+  - +.practicalmoneyskills.cn
+  - +.practicalmoneyskills.com.cn
   - +.practivate.adobe
   - +.practivate.adobe.ipp
   - +.practivate.adobe.newoa
@@ -17129,7 +17299,9 @@ payload:
   - +.proseries.com
   - +.prostate-exam-info.com
   - +.prostoporno.net
+  - +.prostores.cn
   - +.prostores.com
+  - +.prostores.com.cn
   - +.prostudiobeatscybersale.com
   - +.prothots.com
   - +.proton.me
@@ -17508,8 +17680,10 @@ payload:
   - +.rayark.net
   - +.rayfme.com
   - +.razer.com
+  - +.razerapi.com
   - +.razerofficial.com
   - +.razersupport.com
+  - +.razersynapse.com
   - +.razerzone.com
   - +.razyboard.com
   - +.rb-crisis.com
@@ -17544,6 +17718,7 @@ payload:
   - +.rcl07.xyz
   - +.rclon.com
   - +.rd.com
+  - +.rdatasrv.net
   - +.rdio.com
   - +.rds-yes.buzz
   - +.rdtcdn.com
@@ -17796,7 +17971,10 @@ payload:
   - +.riot-games.com
   - +.riot.com
   - +.riot.net
+  - +.riotcdn.com
   - +.riotcdn.net
+  - +.riotesports.com
+  - +.riotesportsdata.com
   - +.riotforgegames.com
   - +.riotgames.com
   - +.riotgames.info
@@ -17804,6 +17982,7 @@ payload:
   - +.riotgames.tv
   - +.riotpin.com
   - +.riotpoints.com
+  - +.riotsports.com
   - +.ripple.com
   - +.riseup.net
   - +.risextube.com
@@ -17893,6 +18072,7 @@ payload:
   - +.roughebonysex.com
   - +.roughman.net
   - +.roushuwo.com
+  - +.route53.cn
   - +.routerboard.com
   - +.routledgehandbooks.com
   - +.rowblocks.com
@@ -18100,6 +18280,7 @@ payload:
   - +.safetycli.com
   - +.saffrontech.com
   - +.sage-observability.tech
+  - +.sagemaker.com.cn
   - +.sagepub.com
   - +.sagernet.org
   - +.sahabatsetiasmartone.com
@@ -18129,13 +18310,18 @@ payload:
   - +.samsclub
   - +.samsung
   - +.samsung.com
+  - +.samsung.com.cn
+  - +.samsungadhub.com
+  - +.samsungads.com
   - +.samsungapps.com
   - +.samsungcloud.com
+  - +.samsungcloudcn.com
   - +.samsungconsent.com
   - +.samsungdm.com
   - +.samsungeshop.com.cn
   - +.samsunggalaxyfriends.com
   - +.samsunghealth.com
+  - +.samsunghealthcn.com
   - +.samsungiotcloud.com
   - +.samsungiots.com
   - +.samsungknox.com
@@ -18325,6 +18511,7 @@ payload:
   - +.secretsline.biz
   - +.secretubes.com
   - +.sectigo.com
+  - +.sectigochina.com
   - +.secure-paypal.info
   - +.securecloudtransformation.com
   - +.securepaypal.info
@@ -18409,6 +18596,7 @@ payload:
   - +.services-apple.net
   - +.services-exchange.com
   - +.serviceshp.com
+  - +.serving-sys.com
   - +.serviporno.com
   - +.sesawe.net
   - +.sesawe.org
@@ -18629,6 +18817,7 @@ payload:
   - +.sh-xuxingda.com
   - +.sh83.xyz
   - +.shadbase.com
+  - +.shadcn.com
   - +.shadeyouvpn.com
   - +.shadowcomplex.com
   - +.shadowlaunch.com
@@ -18929,6 +19118,7 @@ payload:
   - +.sky.com
   - +.skyassets.com
   - +.skybet.com
+  - +.skycdn.com.cn
   - +.skykiwi.com
   - +.skylanders.com
   - +.skymansion.net
@@ -19140,6 +19330,7 @@ payload:
   - +.sonematic.net
   - +.sonemic.com
   - +.songjianjun.com
+  - +.songofnunu.com
   - +.sonicbbs.cc
   - +.sonidodelaesperanza.org
   - +.sonorousporn.com
@@ -19965,6 +20156,7 @@ payload:
   - +.teachmyass.com
   - +.teachparentstech.org
   - +.teamamericany.com
+  - +.teamfighttactics.com
   - +.teamneedforspeed.com
   - +.teamskeet.com
   - +.teamspeak-services.com
@@ -20042,6 +20234,7 @@ payload:
   - +.tellapart.com
   - +.tellme.pw
   - +.tellmewhygame.com
+  - +.tellstones.com
   - +.temasek
   - +.temetube.xyz
   - +.temp-mail.org
@@ -20057,6 +20250,7 @@ payload:
   - +.terabox1024.com
   - +.teraboxcdn.com
   - +.terapeack.com
+  - +.terapeak.cn
   - +.terapeak.com
   - +.terapeak.com.hk
   - +.terapeak.hk
@@ -20217,10 +20411,12 @@ payload:
   - +.theleakbay.com
   - +.thelegendarystarfy.com
   - +.thelittleslush.com
+  - +.themageseeker.com
   - +.themarvelexperiencetour.com
   - +.themathsfactor.com
   - +.themeforest.net
   - +.themilfmovies.com
+  - +.themostdangerousgames.com
   - +.themoviedb.org
   - +.thenationalpulse.com
   - +.thenewgirlspooping.com
@@ -20294,6 +20490,7 @@ payload:
   - +.thewitcher.com
   - +.thewitnesshk.com
   - +.thewonderful101.com
+  - +.theworkpc.com
   - +.theync.com
   - +.theyxxx.com
   - +.thieme-connect.com
@@ -20464,6 +20661,7 @@ payload:
   - +.timestalks.com
   - +.timeweb.cloud
   - +.timeweb.com
+  - +.timeweb.org
   - +.timeweb.tech
   - +.timi1.me
   - +.timo0.com
@@ -20743,6 +20941,7 @@ payload:
   - +.truesocial.media
   - +.trulyergonomic.com
   - +.trunest.com
+  - +.trust-provider.cn
   - +.trust-provider.com
   - +.trustarc.com
   - +.trustasiassl.com
@@ -20943,6 +21142,7 @@ payload:
   - +.twazzup.com
   - +.twbbs.org
   - +.twblogger.com
+  - +.twc1.net
   - +.twcomix.com
   - +.twdvd.com
   - +.tweakadmin.com
@@ -21407,6 +21607,7 @@ payload:
   - +.v-has.com
   - +.v.recipes
   - +.v.roucdn
+  - +.v0.com
   - +.v2.help
   - +.v2.hysteria.network
   - +.v2ex.co
@@ -21429,6 +21630,7 @@ payload:
   - +.vagrantcloud.com
   - +.vagrantup.com
   - +.valeursactuelles.com
+  - +.valorantesports.com
   - +.valorinveste.com
   - +.valoryirene.com
   - +.value-domain.com
@@ -21506,6 +21708,7 @@ payload:
   - +.vercel-dns.com
   - +.vercel-insights.com
   - +.vercel-status.com
+  - +.vercel-storage.com
   - +.vercel.blog
   - +.vercel.com
   - +.vercel.events
@@ -21686,6 +21889,7 @@ payload:
   - +.virtuousrom.com
   - +.visa
   - +.visa-atm.com
+  - +.visa.cn
   - +.visa.com
   - +.visa.com.cn
   - +.visa.com.co
@@ -21708,13 +21912,17 @@ payload:
   - +.visafulfillment.com
   - +.visaglobalfinance.com
   - +.visaicsdirect.com
+  - +.visainfinite.cn
   - +.visaitalia.com
   - +.visakorea.com
   - +.visaluxuryhotelcollection.com
   - +.visaluxuryhotels.com
   - +.visamiddleeast.com
   - +.visanet.net
+  - +.visapay.cn
   - +.visapcsdirect.com
+  - +.visaplatinum.cn
+  - +.visaplatinum.com.cn
   - +.visaplus.com
   - +.visasignaturehotels.com
   - +.visasoutheasteurope.com
@@ -22172,6 +22380,7 @@ payload:
   - +.webofscience.com
   - +.webpass.net
   - +.webpkgcache.com
+  - +.webredirect.org
   - +.webrtc.org
   - +.webrush.net
   - +.webs-tv.net
@@ -22183,6 +22392,8 @@ payload:
   - +.webtoonscorp.com
   - +.webtype.com
   - +.webupd8.org
+  - +.webvisor.com
+  - +.webvisor.org
   - +.webwarper.net
   - +.webworkerdaily.com
   - +.wechatlawsuit.com
@@ -22369,6 +22580,7 @@ payload:
   - +.wildcamporn.com
   - +.wildfanny.com
   - +.wildfreevideos.com
+  - +.wildriftesports.com
   - +.wildxxxhardcore.com
   - +.wiley.com
   - +.willhains.com
@@ -22858,6 +23070,7 @@ payload:
   - +.xn--74q434dwff.com
   - +.xn--74q434dwff.net
   - +.xn--7hv594h.com
+  - +.xn--7hvy28f.cn
   - +.xn--80aaazx1an0a.lol
   - +.xn--80adxhks
   - +.xn--80ao21a
@@ -23285,12 +23498,14 @@ payload:
   - +.yaburi.men
   - +.yaddal.tv
   - +.yadori.club
+  - +.yads.tech
   - +.yaeby.info
   - +.yaeby.pro
   - +.yahoo
   - +.yahoo-news.com.hk
   - +.yahoo.cn
   - +.yahoo.com
+  - +.yahoo.com.cn
   - +.yahoo.com.co
   - +.yahoo.com.hk
   - +.yahoo.hk
@@ -23312,6 +23527,7 @@ payload:
   - +.yammer.com
   - +.yamoon.club
   - +.yandex
+  - +.yandex-ad.cn
   - +.yandex-bank.net
   - +.yandex-team.com
   - +.yandex.aero
@@ -23331,10 +23547,12 @@ payload:
   - +.yandexcom.net
   - +.yandexdataschool.com
   - +.yandexgo.com
+  - +.yandexmetrica.com
   - +.yandexwebcache.net
   - +.yandexwebcache.org
   - +.yanghengjun.com
   - +.yangjianli.com
+  - +.yango-ads.com
   - +.yango-b2b.com
   - +.yango-team.com
   - +.yango-tech.com
@@ -23521,6 +23739,7 @@ payload:
   - +.youtrack.cloud
   - +.youtrannytube.com
   - +.youtube
+  - +.youtube-3rd-party.com
   - +.youtube-nocookie.com
   - +.youtube.co
   - +.youtube.com
