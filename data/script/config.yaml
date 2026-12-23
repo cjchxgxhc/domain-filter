@@ -132,10 +132,9 @@ ads:
       source:
         - local:data/self/ads/addlist.txt
         - https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt
-        - "@ads_10007"
     - type: discard_parent
       source:
-        - "@ads_white"
+        - "@ads_white_lite"
 ads_big:
   rules:
     - type: add
@@ -157,7 +156,6 @@ ads_adguard_home:
       source:
         - "@ads_lite"
         - "@ads"
-        - "@ads_big"
 ads_proxy:
   title: Ads Proxy
   description: 适用于代理程序。
