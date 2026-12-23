@@ -2,9 +2,9 @@
 
 > 适用于代理程序。
 
-**规则总数：201,213**    **更新时间：2026-12-21 08:11:27 (CST)**
+**规则总数：200,569**    **更新时间：2026-12-23 23:09:40 (CST)**
 
 | 文件 | 规则数 | 去重 | 直链 | CDN | Fastly | ghproxy |
 | :--- | ---: | :---: | :---: | :---: | :---: | :---: |
-| `clash.yaml` | 201,213 | OK | [↓](https://raw.githubusercontent.com/cjchxgxhc/domain-filter/refs/heads/rule/data/rules/ads_proxy/clash.yaml) | [CDN](https://cdn.jsdelivr.net/gh/cjchxgxhc/domain-filter@rule/data/rules/ads_proxy/clash.yaml) | [Fastly](https://fastly.jsdelivr.net/gh/cjchxgxhc/domain-filter@rule/data/rules/ads_proxy/clash.yaml) | [ghproxy](https://ghproxy.net/https://raw.githubusercontent.com/cjchxgxhc/domain-filter/refs/heads/rule/data/rules/ads_proxy/clash.yaml) |
+| `clash.yaml` | 200,569 | OK | [↓](https://raw.githubusercontent.com/cjchxgxhc/domain-filter/refs/heads/rule/data/rules/ads_proxy/clash.yaml) | [CDN](https://cdn.jsdelivr.net/gh/cjchxgxhc/domain-filter@rule/data/rules/ads_proxy/clash.yaml) | [Fastly](https://fastly.jsdelivr.net/gh/cjchxgxhc/domain-filter@rule/data/rules/ads_proxy/clash.yaml) | [ghproxy](https://ghproxy.net/https://raw.githubusercontent.com/cjchxgxhc/domain-filter/refs/heads/rule/data/rules/ads_proxy/clash.yaml) |
 

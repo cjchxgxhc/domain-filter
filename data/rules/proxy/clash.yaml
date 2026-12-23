@@ -1,5 +1,5 @@
 # 所有需要被代理分流的域名。
-# 适用：Clash  规则数：24,082
+# 适用：Clash  规则数：23,993
 #
 payload:
   - +.000webhost.com
@@ -691,7 +691,6 @@ payload:
   - +.about.me
   - +.aboutamazon.cn
   - +.aboutamazon.com
-  - +.aboutdebian.com
   - +.aboutfacebook.com
   - +.aboutgfw.com
   - +.aboutmcdonalds.com
@@ -1228,7 +1227,6 @@ payload:
   - +.alienware.com
   - +.alienware.hk
   - +.alienware.net
-  - +.alionet.org
   - +.alive-project.com
   - +.aliveipc.com
   - +.aliveitsm.com
@@ -1618,8 +1616,6 @@ payload:
   - +.anti1984.com
   - +.antichristendom.com
   - +.antiwave.net
-  - +.antixforum.com
-  - +.antixlinux.com
   - +.antpool.com
   - +.anudetube.com
   - +.anuneko.com
@@ -1940,15 +1936,9 @@ payload:
   - +.archiveofourown.com
   - +.archiveofourown.net
   - +.archiveofourown.org
-  - +.archlinux-br.org
-  - +.archlinux-es.org
   - +.archlinux.org
   - +.archlinuxarm.org
   - +.archlinuxcn.org
-  - +.archtr.org
-  - +.arcolinux.com
-  - +.arcolinux.info
-  - +.arcolinuxforum.com
   - +.arcraiders.com
   - +.arctosia.com
   - +.area120.com
@@ -2536,7 +2526,6 @@ payload:
   - +.b0ne.com
   - +.b3boos.com
   - +.b3bos.com
-  - +.b4a.run
   - +.b6b33.com
   - +.ba
   - +.baazee.com
@@ -2565,7 +2554,6 @@ payload:
   - +.babylonbee.com
   - +.babynet.com.hk
   - +.babyzone.com
-  - +.back4app.com
   - +.backchina.com
   - +.backdoorlesbians.com
   - +.backroomcastingcouch.com
@@ -3400,7 +3388,6 @@ payload:
   - +.bjnewlife.org
   - +.bjs.org
   - +.bjzc.org
-  - +.bkhome.org
   - +.bkkdown.site
   - +.bkrtx.com
   - +.bl-doujinsouko.com
@@ -3531,7 +3518,6 @@ payload:
   - +.bluekai.com
   - +.bluemix.com
   - +.bluemix.net
-  - +.bluesabre.org
   - +.bluestacks.com
   - +.bluffyporn.com
   - +.blurams.com
@@ -3972,8 +3958,6 @@ payload:
   - +.bsappapi.cc
   - +.bsappapi.com
   - +.bscdnweb.com
-  - +.bsdguru.org
-  - +.bsdnexus.com
   - +.bsersd.xyz
   - +.bsky.chat
   - +.bsky.network
@@ -4014,7 +3998,6 @@ payload:
   - +.budatt.com
   - +.buddhistchannel.tv
   - +.buddymedia.com
-  - +.budgie-desktop.org
   - +.budimg.cn
   - +.buffered.com
   - +.bugsnag.com
@@ -4513,7 +4496,6 @@ payload:
   - +.cencoastbmw.com
   - +.cenkei.com
   - +.centerforhumanreprod.com
-  - +.centos-italia.org
   - +.centos.org
   - +.centralnation.com
   - +.centralvalidation.com
@@ -4817,7 +4799,6 @@ payload:
   - +.cindymovies.com
   - +.cinemax.com
   - +.cinepornogratis.com
-  - +.cinnamon.org
   - +.cios.org
   - +.cipfg.org
   - +.cipriani
@@ -4924,16 +4905,11 @@ payload:
   - +.clco.cc
   - +.cleansite.biz
   - +.cleansite.info
-  - +.clear.co.com
-  - +.clearcenter.com
   - +.clearharmony.net
   - +.clearlinux.cn
   - +.clearlinux.org
-  - +.clearos.com
   - +.clearpool.finance
   - +.clearsurance.com
-  - +.clearunited.com
-  - +.clearvm.com
   - +.clearwisdom.net
   - +.clementine-player.org
   - +.clemesha.org
@@ -5571,7 +5547,6 @@ payload:
   - +.dadazim.com
   - +.daddyslilangel.com
   - +.dadi360.com
-  - +.daemonforums.org
   - +.dafabet.com
   - +.dafagood.com
   - +.dafahao.com
@@ -5739,17 +5714,8 @@ payload:
   - +.dealtree.org
   - +.deasians.com
   - +.debank.com
-  - +.debian-administration.org
-  - +.debian-fr.org
-  - +.debian-fr.xyz
-  - +.debian-handbook.info
-  - +.debian.net
   - +.debian.org
   - +.debianadmin.com
-  - +.debiancn.org
-  - +.debianitalia.org
-  - +.debianizzati.org
-  - +.debianpt.org
   - +.debug.com
   - +.debugproject.com
   - +.debuntu.org
@@ -6317,9 +6283,18 @@ payload:
   - +.doubibackup.com
   - +.doubiyunbackup.com
   - +.doubleclick-cn.net
+  - +.doubleclick-net.com
   - +.doubleclick.cn
   - +.doubleclick.com
   - +.doubleclick.net
+  - +.doubleclick1.xyz
+  - +.doubleclick2.xyz
+  - +.doubleclick3.xyz
+  - +.doubleclick4.xyz
+  - +.doubleclick5.xyz
+  - +.doubleclick6.xyz
+  - +.doubleclickbygoogle.com
+  - +.doubleclicks.me
   - +.doublethinklab.org
   - +.douchi.space
   - +.doufurufabu.xyz
@@ -6454,7 +6429,6 @@ payload:
   - +.dropboxstatic.com
   - +.dropboxteam.com
   - +.dropboxusercontent.com
-  - +.droplinegnome.org
   - +.droplr.com
   - +.dropmocks.com
   - +.drpc.org
@@ -6609,7 +6583,6 @@ payload:
   - +.e-gold.com
   - +.e-hentai.org
   - +.e-hentaidb.com
-  - +.e-pup.5d6d.com
   - +.e-traderland.net
   - +.e-tugra.com
   - +.e-zone.com.hk
@@ -6915,6 +6888,7 @@ payload:
   - +.eg
   - +.egotastic.com
   - +.egta.com
+  - +.ehg-youtube.hitbox.com
   - +.ehgt.org
   - +.ehtracker.org
   - +.ehv.cc
@@ -7006,7 +6980,6 @@ payload:
   - +.encryptedsni.com
   - +.encuentroscasualesoecuador.com
   - +.encyclopedia.com
-  - +.endeavouros.com
   - +.endnote.com
   - +.eneba.com
   - +.eneba.games
@@ -7261,7 +7234,6 @@ payload:
   - +.eulam.com
   - +.eurekaselect.com
   - +.eurekavpt.com
-  - +.euro-linux.com
   - +.eurobabeindex.com
   - +.eurocodesoftware.com
   - +.eurogirlsescort.com
@@ -7308,7 +7280,6 @@ payload:
   - +.excedo.com
   - +.exchristian.hk
   - +.excitebots.com
-  - +.exdebian.org
   - +.exec-appointments.com
   - +.exeporn.net
   - +.exgirlfriendmarket.com
@@ -7886,9 +7857,6 @@ payload:
   - +.feceboox.com
   - +.fececbook.com
   - +.fedex
-  - +.fedora-es.com
-  - +.fedora-fr.org
-  - +.fedora-hungary.org
   - +.fedoraforum.org
   - +.fedorainfracloud.org
   - +.fedoramagazine.org
@@ -8143,7 +8111,6 @@ payload:
   - +.fluxerstatic.com
   - +.fluxerstatus.com
   - +.fluxerusercontent.com
-  - +.fly-metrics.net
   - +.flydiv.com
   - +.flyflv.com
   - +.flyingjizz.com
@@ -8206,7 +8173,6 @@ payload:
   - +.formit360.com
   - +.formitfactory.com
   - +.formula1.com
-  - +.forosuse.org
   - +.forpojie.pics
   - +.fortawesome.com
   - +.forthebadge.com
@@ -8450,11 +8416,6 @@ payload:
   - +.freebrowser.org
   - +.freebs.com
   - +.freebsd.org
-  - +.freebsddiary.org
-  - +.freebsdfoundation.org
-  - +.freebsdmall.com
-  - +.freebsdnews.com
-  - +.freebsdsoftware.org
   - +.freebuff.com
   - +.freecamsfan.com
   - +.freecamstars.com
@@ -8566,7 +8527,6 @@ payload:
   - +.frescolib.org
   - +.fresenius
   - +.freshporno.net
-  - +.freshports.org
   - +.freshscat.com
   - +.freudbox.com
   - +.freyalist.com
@@ -9000,7 +8960,6 @@ payload:
   - +.gent
   - +.genting
   - +.gentoo.org
-  - +.gentoovps.net
   - +.genuitec.com
   - +.geocities.com
   - +.geodesummit.com
@@ -9414,6 +9373,7 @@ payload:
   - +.googleadservices.com
   - +.googleadsserving.cn
   - +.googleanalytics.com
+  - +.googleapi.club
   - +.googleapis-cn.com
   - +.googleapis.cn
   - +.googleapis.com
@@ -9457,6 +9417,7 @@ payload:
   - +.googleplus.com
   - +.googlescholar.com
   - +.googlescholar.comusa
+  - +.googleseo.life
   - +.googlesile.com
   - +.googlesource.com
   - +.googlestore.com
@@ -12226,7 +12187,6 @@ payload:
   - +.kaktuz.com
   - +.kalachakralugano.org
   - +.kali.org
-  - +.kalilinux.org
   - +.kamababa.com
   - +.kamisama-maeda-lab.com
   - +.kampalaexclusiveescorts.com
@@ -12463,7 +12423,6 @@ payload:
   - +.koureio.net
   - +.kouwobb.com
   - +.kowalczyk.info
-  - +.koyeb.com
   - +.kozow.com
   - +.kp
   - +.kpacg.com
@@ -12506,10 +12465,6 @@ payload:
   - +.kubakuba1996.com
   - +.kubeacademy.com
   - +.kubeapps.com
-  - +.kubuntu-de.org
-  - +.kubuntu-es.org
-  - +.kubuntu.org
-  - +.kubuntuforums.net
   - +.kucoin.com
   - +.kucoin.plus
   - +.kui.name
@@ -12827,7 +12782,6 @@ payload:
   - +.linemobile.com
   - +.linemyshop.com
   - +.lineshoppingseller.com
-  - +.linfx.com
   - +.lingeriepornonly.com
   - +.linglingfa.com
   - +.lingualeo.com
@@ -12852,9 +12806,6 @@ payload:
   - +.linux.org.hk
   - +.linuxfoundation.org
   - +.linuxfromscratch.org
-  - +.linuxfx.org
-  - +.linuxliteos.com
-  - +.linuxliteos.org
   - +.linuxmint.com
   - +.linuxtoy.org
   - +.lionsroar.com
@@ -13110,7 +13061,6 @@ payload:
   - +.lua.org
   - +.luanlunmv.cc
   - +.lubetube.com
-  - +.lubuntu.me
   - +.lucahmelayu.club
   - +.lucasentertainment.com
   - +.lucasfilm.com
@@ -13149,9 +13099,7 @@ payload:
   - +.lvv2.com
   - +.lwwcn.buzz
   - +.lwwcn.xyz
-  - +.lxde.org
   - +.lxqt-project.org
-  - +.lxqt.org
   - +.lxxlxx.com
   - +.ly
   - +.lyfhk.net
@@ -13170,7 +13118,6 @@ payload:
   - +.ma1lib.org
   - +.maa.plus
   - +.mabbank.com
-  - +.maboxlinux.org
   - +.mac-mini.com
   - +.mac.com
   - +.mac.wang
@@ -13331,7 +13278,6 @@ payload:
   - +.manhwahentai.me
   - +.maniakey.homes
   - +.maniash.com
-  - +.manjaro-it.org
   - +.manjaro.org
   - +.manorama.com
   - +.manoramanews.com
@@ -13450,7 +13396,6 @@ payload:
   - +.matainja.com
   - +.matchmover.com
   - +.mate-desktop.org
-  - +.mate.org
   - +.mathiew-badimon.com
   - +.mathjax.org
   - +.mathoverflow.net
@@ -13929,7 +13874,6 @@ payload:
   - +.minilangley.com
   - +.minilat.com
   - +.minilaval.com
-  - +.minilinux.net
   - +.minilondon.co
   - +.minimarkham.com
   - +.minimoncton.com
@@ -13977,7 +13921,6 @@ payload:
   - +.minneapolisbmw.com
   - +.minneapolisbmw.net
   - +.mint
-  - +.mintguide.org
   - +.minuporno.com
   - +.minzhuhua.net
   - +.minzhuzhanxian.com
@@ -14496,10 +14439,8 @@ payload:
   - +.mx
   - +.mx.hao123.com
   - +.mx981.com
-  - +.mxlinux.org
   - +.mxlogin.com
   - +.mxmcdn.net
-  - +.mxrepo.com
   - +.mxroute.com
   - +.mxroutedocs.com
   - +.mxroutehelp.com
@@ -15831,7 +15772,6 @@ payload:
   - +.onmypc.info
   - +.onmypc.net
   - +.onmypc.org
-  - +.onrender.com
   - +.onsalekey.com
   - +.onsaletrend.com
   - +.onstream.cc
@@ -15882,8 +15822,6 @@ payload:
   - +.openstreetmap.net
   - +.openstreetmap.org
   - +.openstreetmaps.org
-  - +.opensuse-community.org
-  - +.opensuse-guide.org
   - +.opensuse.org
   - +.opentech.fund
   - +.opentgc.com
@@ -16165,7 +16103,6 @@ payload:
   - +.parkinfo.com
   - +.parkvv.com
   - +.parler.com
-  - +.parrotlinux.org
   - +.parse.com
   - +.parsevideo.com
   - +.parsian-bank.com
@@ -16374,8 +16311,6 @@ payload:
   - +.pcgamestorrents.com
   - +.pcgeekblog.com
   - +.pcij.org
-  - +.pclinuxos-fr.tuxfamily.org
-  - +.pclinuxos.com
   - +.pcloud.com
   - +.pcmarket.com.hk
   - +.pcre.org
@@ -17380,8 +17315,6 @@ payload:
   - +.punishbang.com
   - +.punishworld.com
   - +.punyu.com
-  - +.puppylinux.org
-  - +.puppylinuxnews.org
   - +.pure18.com
   - +.pureapk.com
   - +.pureconcepts.net
@@ -17390,7 +17323,6 @@ payload:
   - +.purelov5.com
   - +.purelyceleb.com
   - +.purenudism.com
-  - +.pureos.net
   - +.purepdf.com
   - +.puresexmovies.com
   - +.puretaboo.com
@@ -17736,7 +17668,6 @@ payload:
   - +.react.com
   - +.reactjs.com
   - +.reactjs.org
-  - +.reactos.org
   - +.read01.com
   - +.read100.com
   - +.readcube.com
@@ -17800,7 +17731,6 @@ payload:
   - +.reaxys.com
   - +.rebatesrule.net
   - +.rebirth-fy.com
-  - +.rebornos.org
   - +.rebrandly.com
   - +.recaptcha-cn.net
   - +.recaptcha.net
@@ -17883,7 +17813,6 @@ payload:
   - +.remirepo.net
   - +.renanse.com
   - +.renchead.com
-  - +.render.com
   - +.renderingtoolkit.org
   - +.renderos.com
   - +.reneerossvideos.com
@@ -17992,7 +17921,6 @@ payload:
   - +.rk.com
   - +.rlczdo.xyz
   - +.rlwlw.com
-  - +.rlworkman.net
   - +.rm2029.com
   - +.rmjdw.com
   - +.rmjdw132.info
@@ -18015,7 +17943,6 @@ payload:
   - +.robobat.com
   - +.roboforex.com
   - +.roboform.com
-  - +.robolinux.org
   - +.roborecall.com
   - +.robotoffice.com
   - +.robustnessiskey.com
@@ -18082,7 +18009,6 @@ payload:
   - +.royalsocietypublishing.org
   - +.rpglogs.com
   - +.rplay.live
-  - +.rpm.pbone.net
   - +.rpmfusion.org
   - +.rprimelab.com
   - +.rrcbsn.com
@@ -18387,7 +18313,6 @@ payload:
   - +.sbitravelcard.com
   - +.sbme.me
   - +.sbnation.com
-  - +.sbopkg.org
   - +.sbs
   - +.sbuxcard.com
   - +.sc
@@ -19148,16 +19073,10 @@ payload:
   - +.slack-redir.net
   - +.slack.com
   - +.slackb.com
-  - +.slackbook.org
-  - +.slackbuilds.org
   - +.slackcertified.com
   - +.slackdemo.com
   - +.slacker.com
   - +.slackhq.com
-  - +.slackware-fr.org
-  - +.slackware-id.org
-  - +.slackware-srbija.org
-  - +.slackware.com
   - +.slandr.net
   - +.slashdot.org
   - +.slashine.onl
@@ -19552,6 +19471,7 @@ payload:
   - +.sshs.pw
   - +.sshs.xyz
   - +.ssl-images-amazon.com
+  - +.ssl-youtube.2cnt.net
   - +.ssl.com
   - +.ssl443.org
   - +.sslpaypal.org
@@ -19631,6 +19551,7 @@ payload:
   - +.starott.com
   - +.starp2p.com
   - +.starplus.com
+  - +.starrails.com
   - +.starship-ent.com
   - +.starsze.icu
   - +.start.com
@@ -19893,10 +19814,6 @@ payload:
   - +.suroot.com
   - +.surrenderat20.net
   - +.suruga-ya.com
-  - +.susebr.org
-  - +.susegeek.com
-  - +.suseitalia.org
-  - +.susek.info
   - +.sushi.com
   - +.sushi.ski
   - +.susiewildin.com
@@ -21329,8 +21246,6 @@ payload:
   - +.ubuntu-ie.org
   - +.ubuntu-it.org
   - +.ubuntu-manual.org
-  - +.ubuntu-mate.community
-  - +.ubuntu-mate.org
   - +.ubuntu-nl.org
   - +.ubuntu-pe.org
   - +.ubuntu-pt.org
@@ -21344,14 +21259,12 @@ payload:
   - +.ubuntu.com
   - +.ubuntu.net
   - +.ubuntu.org.cn
-  - +.ubuntubudgie.org
   - +.ubuntuclub.com
   - +.ubuntuforums.org
   - +.ubuntugeek.com
   - +.ubuntuguide.org
   - +.ubuntulinux.org
   - +.ubuntustats.com
-  - +.ubuntustudio.org
   - +.uc-japan.org
   - +.ucam.org
   - +.ucanews.com
@@ -21440,7 +21353,6 @@ payload:
   - +.uninhibitedcomix.com
   - +.unirule.cloud
   - +.uniswap.org
-  - +.unitedbsd.com
   - +.unitedsocialpress.com
   - +.unity.cn
   - +.unity.com
@@ -22063,6 +21975,7 @@ payload:
   - +.vodka
   - +.voicettank.org
   - +.vokevr.com
+  - +.volna.top
   - +.volvo
   - +.volvo.com
   - +.volvobrandshop.com
@@ -23300,7 +23213,6 @@ payload:
   - +.xtubebdsm.com
   - +.xtubezoo.com
   - +.xu97.vip
-  - +.xubuntu.org
   - +.xuchao.net
   - +.xuchao.org
   - +.xuite.net
@@ -23741,6 +23653,7 @@ payload:
   - +.youtube
   - +.youtube-3rd-party.com
   - +.youtube-nocookie.com
+  - +.youtube.2cnt.net
   - +.youtube.co
   - +.youtube.com
   - +.youtube.com.co
@@ -24027,8 +23940,6 @@ payload:
   - +.zophar.net
   - +.zopim.com
   - +.zorglist.com
-  - +.zorin.com
-  - +.zorincdn.com
   - +.zorrovpn.com
   - +.zotero.org
   - +.zozotown.com

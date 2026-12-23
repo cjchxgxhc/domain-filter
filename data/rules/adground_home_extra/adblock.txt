@@ -4,8 +4,8 @@
 ! Homepage: https://github.com/cjchxgxhc/domain-filter
 ! Expires: 7 days (update frequency)
 ! Element hiding rules: 56 (generic: 56, domain-specific: 0)
-! URL / network rules: 497
-! Pure domain-block rules excluded: 97,743
+! URL / network rules: 496
+! Pure domain-block rules excluded: 98,718
 !
 !----------------------------------------------------------------------------!
 ! Element hiding rules (generic rules first)
@@ -222,7 +222,6 @@
 ||p*-ad-sign.byteimg.com^
 ||ping.*.sogou.com^
 ||qpb*.sohu.com^
-||same*.stockstar.com^
 ||tracker*.qcloud.com^
 ||vs*.gzcu.u3.ucweb.com^
 ||*mistat*.xiaomi.com^

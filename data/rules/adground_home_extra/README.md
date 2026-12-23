@@ -2,9 +2,9 @@
 
 > 白名单和正则规则。
 
-**规则总数：553**    **更新时间：2026-12-21 08:11:27 (CST)**
+**规则总数：552**    **更新时间：2026-12-23 23:09:40 (CST)**
 
 | 文件 | 规则数 | 去重 | 直链 | CDN | Fastly | ghproxy |
 | :--- | ---: | :---: | :---: | :---: | :---: | :---: |
-| `adblock.txt` | 553 | OK | [↓](https://raw.githubusercontent.com/cjchxgxhc/domain-filter/refs/heads/rule/data/rules/adground_home_extra/adblock.txt) | [CDN](https://cdn.jsdelivr.net/gh/cjchxgxhc/domain-filter@rule/data/rules/adground_home_extra/adblock.txt) | [Fastly](https://fastly.jsdelivr.net/gh/cjchxgxhc/domain-filter@rule/data/rules/adground_home_extra/adblock.txt) | [ghproxy](https://ghproxy.net/https://raw.githubusercontent.com/cjchxgxhc/domain-filter/refs/heads/rule/data/rules/adground_home_extra/adblock.txt) |
+| `adblock.txt` | 552 | OK | [↓](https://raw.githubusercontent.com/cjchxgxhc/domain-filter/refs/heads/rule/data/rules/adground_home_extra/adblock.txt) | [CDN](https://cdn.jsdelivr.net/gh/cjchxgxhc/domain-filter@rule/data/rules/adground_home_extra/adblock.txt) | [Fastly](https://fastly.jsdelivr.net/gh/cjchxgxhc/domain-filter@rule/data/rules/adground_home_extra/adblock.txt) | [ghproxy](https://ghproxy.net/https://raw.githubusercontent.com/cjchxgxhc/domain-filter/refs/heads/rule/data/rules/adground_home_extra/adblock.txt) |
 
