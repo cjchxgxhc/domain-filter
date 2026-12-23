@@ -131,7 +131,7 @@ ads:
     - type: add
       source:
         - local:data/self/ads/addlist.txt
-        - https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt
+        - https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdnslite.txt
     - type: discard_parent
       source:
         - "@ads_white_lite"
